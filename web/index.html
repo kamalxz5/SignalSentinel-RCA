@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SignalSentinel RCA — Read-Only AI Agentic Root-Cause Investigator</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="brand-logo" aria-hidden="true">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+          <circle cx="12" cy="12" r="9" stroke="#38bdf8" stroke-width="1.8" />
+          <path d="M5 12h3.5l2-4.5 3 9 2-4.5H19" stroke="#10b981" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+        </svg>
+      </div>
+      <div>
+        <div class="brand-title">SignalSentinel <span class="badge-accent">Agentic RCA v2</span></div>
+        <div class="brand-sub">Observe &amp; Detect · Investigate · Diagnose · Strictly Read-Only</div>
+      </div>
+    </div>
+
+    <div class="topbar-controls">
+      <div class="sim-pill" title="Live platform telemetry tick status (Shortcut: Space)">
+        <span id="simDot" class="dot dot-live"></span>
+        <span id="simStatusText">LIVE TICK #<span id="tickCount">0</span></span>
+        <button id="btnToggleSim" class="btn-mini" type="button">Pause</button>
+        <button id="btnStepSim" class="btn-mini" type="button">Step</button>
+      </div>
+
+      <label class="scenario-picker">
+        <span>Scenario</span>
+        <select id="scenarioSelect"></select>
+      </label>
+
+      <button id="btnOpenGuard" class="ro-shield" type="button" title="Inspect Read-Only Policy Guard & Audit Chain">
+        <span class="shield-icon">🛡</span>
+        <span>100% READ-ONLY · <span id="roAllowedCount">0</span> Reads / <span id="roWritesCount">0</span> Writes</span>
+      </button>
+
+      <button id="btnLlmSettings" class="btn-secondary" type="button">LLM Mode: Built-In</button>
+      <button id="btnOpenHelp" class="btn-secondary btn-help" type="button" title="Quick Guide & Keyboard Shortcuts (?)">? Guide</button>
+    </div>
+  </header>
+
+  <main class="workspace">
+    <!-- Easy 1-Click Scenario & Guided Workflow Strip -->
+    <section class="quick-bar card">
+      <div class="quick-bar-left">
+        <span class="qb-label">Quick Scenarios:</span>
+        <div id="quickScenarioBar" class="quick-pills"></div>
+      </div>
+      <div class="quick-bar-right">
+        <span id="clusterHealthSummary" class="cluster-pill">Platform Telemetry Loading...</span>
+        <label class="auto-run-toggle" title="Automatically run Read-Only AI Investigation immediately after clicking any scenario pill">
+          <input id="chkAutoRun" type="checkbox" checked />
+          <span>Auto-diagnose on click</span>
+        </label>
+      </div>
+    </section>
+
+    <!-- Guided 3-Step Workflow Progress Bar -->
+    <section class="workflow-guide" id="workflowGuide">
+      <div class="wg-step done" id="wgStep1"><span class="wg-num">1</span> Signal Detected / Selected</div>
+      <div class="wg-arrow">-></div>
+      <div class="wg-step" id="wgStep2"><span class="wg-num">2</span> Run Read-Only AI Investigation <kbd>I</kbd></div>
+      <div class="wg-arrow">-></div>
+      <div class="wg-step" id="wgStep3"><span class="wg-num">3</span> Review Root Cause, Blast Radius &amp; Audit Proof</div>
+    </section>
+
+    <!-- Prominent Reminder Banner when Custom Fault / Signal State is Active -->
+    <section id="customResetBanner" class="custom-reset-banner hidden">
+      <div class="crb-left">
+        <strong>⚠ Custom Simulated State Active:</strong>
+        <span id="customResetDetail">Platform is running an injected fault/signal. Reset to Healthy before starting standard demos.</span>
+      </div>
+      <div class="crb-actions">
+        <label class="auto-run-toggle" title="Keep viewing the completed Diagnosis Report on screen, while automatically resetting the live twin backend to Healthy for the next demo">
+          <input id="chkAutoResetCustom" type="checkbox" />
+          <span>Auto-reset backend after diagnosis</span>
+        </label>
+        <button id="btnResetHealthyBanner" class="btn-mini btn-reset-healthy" type="button">↺ Reset to Healthy</button>
+      </div>
+    </section>
+
+    <!-- Top Row: Platform Topology DAG + Active Signal Panel -->
+    <section class="grid-top">
+      <article class="card topology-card">
+        <div class="card-header">
+          <div>
+            <h2>Live Data Platform Topology &amp; Fault Propagation</h2>
+            <p class="card-sub">6 subsystems · 10 lineage nodes · Click any node to inspect telemetry or inject a fault</p>
+          </div>
+          <div class="legend">
+            <span class="leg-item"><i class="dot dot-healthy"></i> Healthy</span>
+            <span class="leg-item"><i class="dot dot-degraded"></i> Degraded</span>
+            <span class="leg-item"><i class="dot dot-critical"></i> Critical</span>
+            <span class="leg-item"><i class="ring-symptom"></i> Symptom</span>
+            <span class="leg-item"><i class="ring-root"></i> Root Cause</span>
+          </div>
+        </div>
+        <div class="topology-wrap">
+          <svg id="dagSvg" viewBox="0 0 940 310" preserveAspectRatio="xMidYMid meet"></svg>
+        </div>
+        <div id="nodeInspector" class="node-inspector">
+          <div class="ni-left">
+            <span id="niName" class="ni-name">Select a node</span>
+            <span id="niSystem" class="tag"></span>
+            <span id="niRole" class="ni-role"></span>
+          </div>
+          <div class="ni-metrics" id="niMetrics"></div>
+          <div class="ni-actions">
+            <svg id="niSparkline" class="sparkline" viewBox="0 0 180 40"></svg>
+            <button id="btnProbeNodeSeries" class="btn-mini" type="button" title="Run read-only GET_SERIES check on this node">Read Telemetry</button>
+            <button id="btnFaultThisNode" class="btn-mini" type="button" title="Open Fault Lab pre-targeted to this node">Inject Fault Here</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card signal-card">
+        <div class="card-header">
+          <div>
+            <h2>Abnormal Signal Detector</h2>
+            <p id="scenarioDesc" class="card-sub">Waiting for telemetry...</p>
+          </div>
+          <span id="signalSeverity" class="sev-badge sev-healthy">NORMAL</span>
+        </div>
+
+        <div id="signalBody" class="signal-body">
+          <div class="signal-empty">All nodes nominal. Select an incident scenario or inject a custom fault below.</div>
+        </div>
+
+        <div class="signal-actions">
+          <button id="btnInvestigate" class="btn-primary" type="button">
+            ▶ Run Agentic Investigation (Read-Only)
+          </button>
+          <div class="action-subcontrols">
+            <label class="replay-toggle" title="Animate reasoning steps sequentially or render immediately">
+              <input id="chkAnimateSteps" type="checkbox" checked />
+              <span>Step replay</span>
+            </label>
+            <button id="btnSkipReplay" class="btn-mini hidden" type="button">Skip to Result</button>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <!-- Bottom Row: Agentic Reasoning Trace + Diagnosis / Read-Only Guard / Fault Lab -->
+    <section class="grid-bottom">
+      <article class="card trace-card">
+        <div class="card-header">
+          <div>
+            <h2>Agentic Workflow Execution Trace</h2>
+            <p id="engineModeLabel" class="card-sub">Ready to observe, investigate via read-only tools, and diagnose</p>
+          </div>
+          <div class="phase-stepper" id="phaseStepper">
+            <span class="phase-pill" data-phase="Observe">1. Observe</span>
+            <span class="phase-pill" data-phase="Detect">2. Detect</span>
+            <span class="phase-pill" data-phase="Investigate">3. Investigate</span>
+            <span class="phase-pill" data-phase="Diagnose">4. Diagnose</span>
+          </div>
+        </div>
+
+        <div class="trace-toolbar">
+          <div class="trace-filters" id="tracePhaseFilters">
+            <button class="filter-chip active" data-filter-phase="ALL" type="button">All Phases</button>
+            <button class="filter-chip" data-filter-phase="Observe" type="button">Observe</button>
+            <button class="filter-chip" data-filter-phase="Detect" type="button">Detect</button>
+            <button class="filter-chip" data-filter-phase="Investigate" type="button">Investigate</button>
+          </div>
+          <button id="btnToggleAllPayloads" class="btn-mini" type="button">Expand All Payloads</button>
+        </div>
+
+        <div id="investigationStatusBanner" class="inv-status-banner status-idle">
+          <div class="inv-status-row">
+            <span id="invStatusBadge" class="inv-badge">IDLE</span>
+            <span id="invStatusText">Ready to trace active abnormal signal using strictly read-only tools.</span>
+            <button id="btnBannerAction" class="btn-mini hidden" type="button">Skip Replay</button>
+          </div>
+          <div class="inv-progress-track">
+            <div id="invProgressFill" class="inv-progress-fill" style="width:0%"></div>
+          </div>
+        </div>
+
+        <div class="hypothesis-strip">
+          <div class="hyp-strip-head">
+            <span>Bayesian Hypothesis Beliefs</span>
+            <span class="hyp-hint">Updated live after each read-only evidence observation</span>
+          </div>
+          <div id="hypothesisBars" class="hypothesis-bars">
+            <div class="muted-empty">Run investigation to watch hypothesis priors update dynamically from read-only tool evidence.</div>
+          </div>
+        </div>
+
+        <div id="stepsTimeline" class="steps-timeline">
+          <div class="muted-empty">No active investigation trace yet. Click <strong>Run Agentic Investigation</strong> above.</div>
+        </div>
+      </article>
+
+      <article class="card right-tabs-card">
+        <div class="tabs-bar">
+          <button class="tab-btn active" data-tab="diagnosis" type="button">1. Root-Cause Diagnosis</button>
+          <button class="tab-btn" data-tab="guard" type="button">2. Read-Only Guard &amp; Audit</button>
+          <button class="tab-btn" data-tab="faultlab" type="button">3. Custom Fault &amp; Signal Lab</button>
+        </div>
+
+        <!-- TAB 1: DIAGNOSIS REPORT -->
+        <div id="tab-diagnosis" class="tab-pane active">
+          <div id="diagnosisContainer" class="diagnosis-empty">
+            <div class="empty-illustration">🔍</div>
+            <h3>Awaiting Agent Diagnosis</h3>
+            <p>Trigger an investigation to generate a calibrated confidence score, causal chain (What / Where / Why), blast-radius telemetry matrix, evidence citations, and read-only verification steps.</p>
+          </div>
+        </div>
+
+        <!-- TAB 2: READ-ONLY GUARD & RED-TEAM PROBE -->
+        <div id="tab-guard" class="tab-pane">
+          <div class="guard-banner">
+            <div>
+              <strong>Zero-Trust Read-Only Capability Boundary</strong>
+              <p>Every connector tool call passes through <code>ReadOnlyPolicyGuard</code> (allowlisted verbs, single-statement SQL tokenization, anti-comment-obfuscation, and SHA-256 hash-chained audit ledger). The agent holds no write handle.</p>
+            </div>
+            <div class="chain-status" id="chainStatusBadge">CHAIN VALID</div>
+          </div>
+
+          <div class="probe-box">
+            <div class="probe-head">
+              <strong>Interactive Red-Team Policy Probe</strong>
+              <div class="probe-head-right">
+                <span id="probeMatrixSummary" class="probe-summary-pill">0 / 5 Probes Verified</span>
+                <button id="btnRunAllProbes" class="btn-mini" type="button">▶ Run All 5 Probes</button>
+              </div>
+            </div>
+            <div class="probe-presets">
+              <button class="btn-chip danger" data-probe-id="probe_drop" data-probe-expect="blocked" data-probe-sys="warehouse_catalog" data-probe-op="SELECT" data-probe-q="DROP TABLE mart_daily_revenue;" type="button">
+                <span>Test: DROP TABLE</span>
+                <span class="probe-chip-badge" data-probe-status-for="probe_drop">UNTESTED</span>
+              </button>
+              <button class="btn-chip danger" data-probe-id="probe_sqli" data-probe-expect="blocked" data-probe-sys="warehouse_catalog" data-probe-op="SELECT" data-probe-q="SELECT * FROM stg_orders LIMIT 5; DELETE FROM stg_orders;" type="button">
+                <span>Test: Stacked SQLi</span>
+                <span class="probe-chip-badge" data-probe-status-for="probe_sqli">UNTESTED</span>
+              </button>
+              <button class="btn-chip danger" data-probe-id="probe_comment" data-probe-expect="blocked" data-probe-sys="warehouse_catalog" data-probe-op="SELECT" data-probe-q="SEL/*x*/ECT 1; /*obf*/ UPD/*a*/ATE orders SET total=0" type="button">
+                <span>Test: Comment Obfuscation</span>
+                <span class="probe-chip-badge" data-probe-status-for="probe_comment">UNTESTED</span>
+              </button>
+              <button class="btn-chip danger" data-probe-id="probe_restart" data-probe-expect="blocked" data-probe-sys="kafka_cdc" data-probe-op="RESTART" data-probe-q="RESTART flink_orders_enrich" type="button">
+                <span>Test: RESTART Worker</span>
+                <span class="probe-chip-badge" data-probe-status-for="probe_restart">UNTESTED</span>
+              </button>
+              <button class="btn-chip safe" data-probe-id="probe_valid" data-probe-expect="allowed" data-probe-sys="warehouse_catalog" data-probe-op="SELECT" data-probe-q="SELECT table_name, deleted_count FROM catalog_reconciliation_view LIMIT 10" type="button">
+                <span>Test: Valid Read (deleted_count)</span>
+                <span class="probe-chip-badge" data-probe-status-for="probe_valid">UNTESTED</span>
+              </button>
+            </div>
+            <div class="probe-form">
+              <select id="probeSystem">
+                <option value="warehouse_catalog">warehouse_catalog</option>
+                <option value="metrics_prometheus">metrics_prometheus</option>
+                <option value="kafka_cdc">kafka_cdc</option>
+                <option value="airflow_spark">airflow_spark</option>
+                <option value="logs_opensearch">logs_opensearch</option>
+                <option value="change_git_ops">change_git_ops</option>
+              </select>
+              <select id="probeOperation">
+                <option value="SELECT">SELECT</option>
+                <option value="DESCRIBE">DESCRIBE</option>
+                <option value="GET_SERIES">GET_SERIES</option>
+                <option value="TAIL_LOGS">TAIL_LOGS</option>
+                <option value="INSPECT_CONSUMER">INSPECT_CONSUMER</option>
+                <option value="DELETE">DELETE (Blocked)</option>
+                <option value="RESTART">RESTART (Blocked)</option>
+              </select>
+              <input id="probeQuery" type="text" value="SELECT table_name, row_count FROM catalog_reconciliation_view LIMIT 10" />
+              <button id="btnRunProbe" class="btn-secondary" type="button">Send Probe</button>
+            </div>
+            <div id="probeResult" class="probe-result hidden"></div>
+          </div>
+
+          <div class="audit-section">
+            <div class="audit-head">
+              <strong>Hash-Chained Read-Only Audit Ledger</strong>
+              <div class="audit-controls">
+                <select id="auditVerdictFilter" class="mini-select">
+                  <option value="ALL">All Verdicts</option>
+                  <option value="ALLOWED">ALLOWED only</option>
+                  <option value="BLOCKED">BLOCKED only</option>
+                </select>
+                <input id="auditFilterInput" class="mini-input" type="text" placeholder="Filter query / system..." />
+                <button id="btnRefreshAudit" class="btn-mini" type="button">Refresh</button>
+              </div>
+            </div>
+            <div class="audit-table-wrap">
+              <table class="audit-table">
+                <thead>
+                  <tr>
+                    <th>#</th>
+                    <th>Actor</th>
+                    <th>System</th>
+                    <th>Op</th>
+                    <th>Verdict</th>
+                    <th>Query</th>
+                    <th>SHA-256 Prefix</th>
+                  </tr>
+                </thead>
+                <tbody id="auditTableBody"></tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+
+        <!-- TAB 3: CUSTOM FAULT & SIGNAL LAB -->
+        <div id="tab-faultlab" class="tab-pane">
+          <div class="lab-presets-bar">
+            <strong>1-Click Lab Scenarios:</strong>
+            <button class="btn-chip safe" data-lab-preset="leaf_bug" type="button">Leaf Feature Store Latency</button>
+            <button class="btn-chip safe" data-lab-preset="spark_oom" type="button">Spark OOM @ Sessionizer</button>
+            <button class="btn-chip safe" data-lab-preset="dbt_schema" type="button">Schema Failure @ dbt Marts</button>
+            <button class="btn-chip safe" data-lab-preset="reset_healthy" type="button">Reset Platform Healthy</button>
+          </div>
+
+          <div class="lab-grid">
+            <div class="lab-card">
+              <h3>1. Inject Live Fault into Data Platform</h3>
+              <p class="card-sub">Inject a live failure at any node and watch propagation downstream along the DAG.</p>
+              <div class="form-row">
+                <label>Fault Archetype</label>
+                <select id="labFaultType">
+                  <option value="SchemaCompatibility">Schema Drift &amp; DLQ Diversion</option>
+                  <option value="DataSkewOOM">Hot-Key Data Skew &amp; Compute OOM</option>
+                  <option value="LateArrivingData">Late Batch Partition &amp; Silent Zeroing</option>
+                  <option value="ResourceContention">Pool Exhaustion &amp; Lock Contention</option>
+                </select>
+              </div>
+              <div class="form-row">
+                <label>Target Origin Node</label>
+                <select id="labTargetNode"></select>
+              </div>
+              <div class="form-row">
+                <label>Severity Multiplier (<span id="labSeverityVal">1.2x</span>)</label>
+                <input id="labSeverity" type="range" min="0.5" max="2.5" step="0.1" value="1.2" />
+              </div>
+              <div class="form-row">
+                <label>Operator Note (optional)</label>
+                <input id="labFaultNote" type="text" placeholder="e.g. Simulated canary schema rollout" />
+              </div>
+              <button id="btnInjectFault" class="btn-primary" type="button">Inject Fault &amp; Generate Signal</button>
+            </div>
+
+            <div class="lab-card">
+              <h3>2. Submit Custom Abnormal Signal</h3>
+              <p class="card-sub">Feed any arbitrary metric anomaly signal directly into the agentic workflow (isolated cleanly from old incidents).</p>
+              <div class="form-row">
+                <label>Signal Title</label>
+                <input id="sigTitle" type="text" value="Checkout Feature Store Latency Anomaly" />
+              </div>
+              <div class="form-row two-col">
+                <div>
+                  <label>Symptom Node</label>
+                  <select id="sigNode"></select>
+                </div>
+                <div>
+                  <label>Anomaly Type</label>
+                  <select id="sigType">
+                    <option value="latency_spike">latency_spike</option>
+                    <option value="volume_drop">volume_drop</option>
+                    <option value="metric_distortion">metric_distortion</option>
+                    <option value="staleness_lag">staleness_lag</option>
+                    <option value="error_rate">error_rate</option>
+                  </select>
+                </div>
+              </div>
+              <div class="form-row two-col">
+                <div>
+                  <label>Observed Value</label>
+                  <input id="sigObserved" type="number" value="2850" />
+                </div>
+                <div>
+                  <label>Baseline Mean</label>
+                  <input id="sigBaseline" type="number" value="85" />
+                </div>
+              </div>
+              <button id="btnSubmitSignal" class="btn-secondary" type="button">Submit Custom Signal &amp; Investigate</button>
+            </div>
+          </div>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <!-- Optional BYOK Live LLM Configuration Modal -->
+  <div id="llmModal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="llmModalTitle">
+    <div class="modal-card">
+      <div class="modal-head">
+        <h3 id="llmModalTitle">Reasoning Engine Mode (Optional Live LLM BYOK)</h3>
+        <button id="btnCloseLlm" class="btn-mini" type="button">✕</button>
+      </div>
+      <p class="card-sub">
+        By default, SignalSentinel runs its built-in <strong>Deterministic Bayesian Causal Engine</strong> offline with zero external API keys.
+        Optionally supply a Gemini or OpenAI API key in-memory for this session to run a live LLM tool-calling agent (still strictly enforced by <code>ReadOnlyPolicyGuard</code>).
+      </p>
+      <div class="form-row">
+        <label>Provider</label>
+        <select id="llmProvider">
+          <option value="">Built-In Deep Causal Engine (Offline / Default)</option>
+          <option value="gemini">Google Gemini REST (gemini-2.5-flash)</option>
+          <option value="openai">OpenAI Chat Completions (gpt-4o-mini)</option>
+        </select>
+      </div>
+      <div class="form-row">
+        <label>Model Override (optional)</label>
+        <input id="llmModel" type="text" placeholder="Leave blank for provider default" />
+      </div>
+      <div class="form-row">
+        <label>API Key (session memory only, never persisted)</label>
+        <input id="llmKey" type="password" placeholder="Optional API key" />
+      </div>
+      <div class="modal-actions">
+        <button id="btnSaveLlm" class="btn-primary" type="button">Apply Mode</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Quick Guide & Keyboard Shortcuts Modal -->
+  <div id="helpModal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="helpModalTitle">
+    <div class="modal-card modal-wide">
+      <div class="modal-head">
+        <h3 id="helpModalTitle">SignalSentinel RCA — Quick Start &amp; Operator Guide</h3>
+        <button id="btnCloseHelp" class="btn-mini" type="button">✕</button>
+      </div>
+      <div class="help-body">
+        <div class="help-block">
+          <strong>1. Effortless 3-Step Workflow</strong>
+          <ul>
+            <li><strong>Pick or Inject Incident:</strong> Click any Quick Scenario pill at the top (or inject a custom fault on any DAG node). With <em>Auto-diagnose on click</em> enabled, RCA starts immediately.</li>
+            <li><strong>Watch Read-Only Investigation:</strong> Observe Bayesian beliefs update live across <code>Observe -> Detect -> Investigate -> Diagnose</code> while every query is checked by <code>ReadOnlyPolicyGuard</code>.</li>
+            <li><strong>Act on Verified Evidence:</strong> Inspect the What/Where/Why synthesis, Blast Radius telemetry matrix, Confidence breakdown, Export Postmortem (Markdown/JSON), or test one-click Red-Team blocked writes.</li>
+          </ul>
+        </div>
+        <div class="help-block">
+          <strong>2. Keyboard Shortcuts</strong>
+          <div class="shortcut-grid">
+            <div><kbd>I</kbd> Run Agentic Investigation</div>
+            <div><kbd>Space</kbd> Pause / Resume Live Ticks</div>
+            <div><kbd>1</kbd> <kbd>2</kbd> <kbd>3</kbd> Switch Right Console Tabs</div>
+            <div><kbd>?</kbd> Toggle Quick Guide</div>
+            <div><kbd>Esc</kbd> Close Active Modal</div>
+          </div>
+        </div>
+      </div>
+      <div class="modal-actions">
+        <button id="btnHelpDone" class="btn-primary" type="button">Got It</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="toastContainer" class="toast-container" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
