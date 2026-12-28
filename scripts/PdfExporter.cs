@@ -55,7 +55,7 @@ namespace SignalSentinel.Export
             if (drawChrome)
             {
                 // Top subtle divider & running header
-                DrawText("F2", 8.5, MarginLeft, PageHeight - 28, 0.25, 0.35, 0.50, "SignalSentinel RCA  |  Read-Only AI Agentic Root-Cause Analysis Demo Model");
+                DrawText("F2", 8.5, MarginLeft, PageHeight - 28, 0.25, 0.35, 0.50, "SignalSentinel RCA  |  Level 2 Read-Only RCA & Human Approval Gate");
                 DrawLine(MarginLeft, PageHeight - 34, PageWidth - MarginRight, PageHeight - 34, 0.80, 0.84, 0.90, 0.6);
                 _y = PageHeight - 54;
             }
@@ -77,16 +77,16 @@ namespace SignalSentinel.Export
             DrawFilledRect(0, PageHeight - 118, PageWidth, 118, 0.055, 0.085, 0.145);
             DrawFilledRect(0, PageHeight - 122, PageWidth, 4, 0.22, 0.74, 0.97);
             DrawText("F2", 21, MarginLeft, PageHeight - 48, 1.0, 1.0, 1.0, "SignalSentinel RCA");
-            DrawText("F2", 11.5, MarginLeft, PageHeight - 69, 0.45, 0.84, 0.99, "Read-Only AI Agentic Root-Cause Analysis Demo Software");
+            DrawText("F2", 11.5, MarginLeft, PageHeight - 69, 0.45, 0.84, 0.99, "Level 2 Complete Solution: RCA, Recommendation & Human Approval Gate");
             DrawText("F1", 9.0, MarginLeft, PageHeight - 91, 0.76, 0.83, 0.92,
                 "Complete Engineering Dossier, Architecture Reference, Verification Summary & Full Source Code");
             DrawText("F3", 8.2, MarginLeft, PageHeight - 108, 0.43, 0.91, 0.72,
-                "Runtime: Windows PowerShell 5.1 + .NET 4.x (Zero Deps)  |  Tests: 152 Backend + 12 Browser E2E Passed");
+                "Runtime: Windows PowerShell 5.1 + .NET 4.x (Zero Deps)  |  Tests: 163 Backend + 14 Browser E2E Passed");
 
             _y = PageHeight - 142;
 
             DrawSectionHeading("1. System Overview & Core Requirements");
-            DrawParagraph("SignalSentinel RCA models an autonomous AI agentic workflow that ingests an abnormal telemetry signal from a live data platform, performs multi-step read-only investigation across six subsystems, and synthesizes a calibrated root-cause diagnosis with verifiable evidence citations.", 9.2, 12.2);
+            DrawParagraph("SignalSentinel RCA takes an abnormal live-platform signal through read-only investigation and calibrated diagnosis, then creates an evidence-backed remediation package with risk, impact, validation and rollback. The agent stops at a mandatory human approval gate and never applies a system change.", 9.2, 12.2);
             _y -= 2;
 
             DrawBullet("Observe & Detect: Validates signal severity (Z-score / baseline delta), walks the 10-node data lineage DAG, and scans upstream nodes to separate the downstream symptom from the fault origin boundary.");
@@ -174,10 +174,10 @@ namespace SignalSentinel.Export
                 "# Launch web console (auto-fallback if 8787 is busy; prints & opens URL)",
                 "powershell -NoProfile -ExecutionPolicy Bypass -File .\\scripts\\Start-Server.ps1 -Port 8787 -OpenBrowser",
                 "",
-                "# Run 152-assertion backend security, RCA calibration, export & HTTP suite",
+                "# Run 163-assertion backend security, RCA calibration, export & HTTP suite",
                 "powershell -NoProfile -ExecutionPolicy Bypass -File .\\tests\\Run-Tests.ps1",
                 "",
-                "# Run 12-assertion real-browser UI E2E suite (Headless Edge/Chrome CDP)",
+                "# Run 14-assertion real-browser UI E2E suite (Headless Edge/Chrome CDP)",
                 "powershell -NoProfile -ExecutionPolicy Bypass -File .\\tests\\Run-UiE2ETests.ps1"
             });
 

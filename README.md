@@ -1,8 +1,16 @@
 # SignalSentinel RCA — Level 2 Read-Only AI Agentic RCA & Approval Gate
 
+![Level 2](https://img.shields.io/badge/Hackathon-Level%202%20Complete-0ea5e9)
+![Safety](https://img.shields.io/badge/Execution-Human%20Approval%20Required-ef4444)
+![Verification](https://img.shields.io/badge/Verified-163%20backend%20%7C%2014%20browser%20checks-10b981)
+
+> **Demo in one click:** launch `start-demo.bat`, then select **Judge Demo**. It runs a deterministic incident through RCA and produces an approval package; auto-apply remains blocked by design.
+
 **SignalSentinel RCA** is a zero-dependency, locally runnable Level 2 demo. It takes abnormal live-platform telemetry through **observe → detect → investigate → diagnose → recommend → human approval gate**. The application is strictly read-only: it prepares a manual remediation decision package but never applies changes.
 
 ## Architecture & Software Model
+
+![Level 2 architecture](docs/assets/level2-architecture.svg)
 
 ```
 Web Console (web/index.html, app.js, styles.css)
@@ -28,6 +36,16 @@ After every diagnosis, `RemediationAndApprovalEngine` creates a SHA-256 integrit
 The package status is `AWAITING_HUMAN_APPROVAL`; `agentStoppedAtGate=true` and `changesApplied=false`. The only decision action is an auditable **manual handoff** record. Attempts to call `/api/remediation/execute` or `/api/approval/apply` always return `403 AUTO_EXECUTION_FORBIDDEN_AT_APPROVAL_GATE`.
 
 Packages can be downloaded for a review panel from `/api/approval-package/export?format=markdown` or `?format=json` after an investigation.
+
+### Judge-Ready Visual Proof
+
+The dashboard makes the safety boundary visible rather than leaving it only in source code or documentation.
+
+| Live signal and read-only investigation | Level 2 approval stop gate |
+| --- | --- |
+| ![Dashboard overview](docs/assets/dashboard-overview.png) | ![Approval gate proof](docs/assets/approval-gate-proof.png) |
+
+The right-hand proof shows `AWAITING_HUMAN_APPROVAL`, `AGENT STOPPED`, `0 CHANGES APPLIED`, and the explicit `403 AUTO_EXECUTION_FORBIDDEN_AT_APPROVAL_GATE` result in one view.
 
 ### 1. Three-Layer Read-Only Enforcement
 1. **Capability Isolation**: `AgenticRcaEngine` receives ONLY `ReadOnlyToolGateway` and `ReadOnlyPolicyGuard`. It has zero reference to `LivePlatformTwin` or any mutation API.

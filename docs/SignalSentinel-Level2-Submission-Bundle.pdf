@@ -1,0 +1,885 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [7 0 R 9 0 R 11 0 R 13 0 R 15 0 R 17 0 R 19 0 R 21 0 R] /Count 8 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier /Encoding /WinAnsiEncoding >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier-Bold /Encoding /WinAnsiEncoding >>
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R /F4 6 0 R >> >> /Contents 8 0 R >>
+endobj
+8 0 obj
+<< /Length 7945 >>
+stream
+0.055 0.085 0.145 rg 0.00 674.00 612.00 118.00 re f
+0.220 0.740 0.970 rg 0.00 670.00 612.00 4.00 re f
+BT /F2 21.0 Tf 1.000 1.000 1.000 rg 1 0 0 1 42.00 744.00 Tm (SignalSentinel RCA) Tj ET
+BT /F2 11.5 Tf 0.450 0.840 0.990 rg 1 0 0 1 42.00 723.00 Tm (Level 2 Complete Solution: RCA, Recommendation & Human Approval Gate) Tj ET
+BT /F1 9.0 Tf 0.760 0.830 0.920 rg 1 0 0 1 42.00 701.00 Tm (Complete Engineering Dossier, Architecture Reference, Verification Summary & Full Source Code) Tj ET
+BT /F3 8.2 Tf 0.430 0.910 0.720 rg 1 0 0 1 42.00 684.00 Tm (Runtime: Windows PowerShell 5.1 + .NET 4.x \(Zero Deps\)  |  Tests: 163 Backend + 14 Browser E2E Passed) Tj ET
+BT /F2 12.0 Tf 0.070 0.140 0.280 rg 1 0 0 1 42.00 650.00 Tm (1. System Overview & Core Requirements) Tj ET
+1.00 w 0.220 0.740 0.970 RG 42.00 646.00 m 570.00 646.00 l S
+BT /F1 9.2 Tf 0.150 0.190 0.260 rg 1 0 0 1 42.00 632.00 Tm (SignalSentinel RCA takes an abnormal live-platform signal through read-only investigation and) Tj ET
+BT /F1 9.2 Tf 0.150 0.190 0.260 rg 1 0 0 1 42.00 619.80 Tm (calibrated diagnosis, then creates an evidence-backed remediation package with risk, impact,) Tj ET
+BT /F1 9.2 Tf 0.150 0.190 0.260 rg 1 0 0 1 42.00 607.60 Tm (validation and rollback. The agent stops at a mandatory human approval gate and never applies a) Tj ET
+BT /F1 9.2 Tf 0.150 0.190 0.260 rg 1 0 0 1 42.00 595.40 Tm (system change.) Tj ET
+BT /F2 8.8 Tf 0.060 0.550 0.750 rg 1 0 0 1 48.00 581.20 Tm (*) Tj ET
+BT /F1 8.8 Tf 0.160 0.200 0.280 rg 1 0 0 1 60.00 581.20 Tm (Observe & Detect: Validates signal severity \(Z-score / baseline delta\), walks the 10-node data) Tj ET
+BT /F1 8.8 Tf 0.160 0.200 0.280 rg 1 0 0 1 60.00 569.80 Tm (lineage DAG, and scans upstream nodes to separate the downstream symptom from the fault origin) Tj ET
+BT /F1 8.8 Tf 0.160 0.200 0.280 rg 1 0 0 1 60.00 558.40 Tm (boundary.) Tj ET
+BT /F2 8.8 Tf 0.060 0.550 0.750 rg 1 0 0 1 48.00 545.50 Tm (*) Tj ET
+BT /F1 8.8 Tf 0.160 0.200 0.280 rg 1 0 0 1 60.00 545.50 Tm (Investigate: Executes an iterative Bayesian hypothesis loop across 6 failure archetypes) Tj ET
+BT /F1 8.8 Tf 0.160 0.200 0.280 rg 1 0 0 1 60.00 534.10 Tm (\(SchemaCompatibility, DataSkewOOM, LateArrivingData, ResourceContention, NetworkTlsDegradation,) Tj ET
+BT /F1 8.8 Tf 0.160 0.200 0.280 rg 1 0 0 1 60.00 522.70 Tm (LocalServingRegression\), updating beliefs and ruling out falsified alternatives.) Tj ET
+BT /F2 8.8 Tf 0.060 0.550 0.750 rg 1 0 0 1 48.00 509.80 Tm (*) Tj ET
+BT /F1 8.8 Tf 0.160 0.200 0.280 rg 1 0 0 1 60.00 509.80 Tm (Diagnose & Calibrate: Synthesizes Executive TL;DR, What / Where / Why, Blast Radius & Affected) Tj ET
+BT /F1 8.8 Tf 0.160 0.200 0.280 rg 1 0 0 1 60.00 498.40 Tm (Telemetry Matrix, [RO-xxxx] citations, prioritized remediations with read-only verification) Tj ET
+BT /F1 8.8 Tf 0.160 0.200 0.280 rg 1 0 0 1 60.00 487.00 Tm (queries, and a 4-component calibrated confidence score with explicit penalties.) Tj ET
+BT /F2 8.8 Tf 0.060 0.550 0.750 rg 1 0 0 1 48.00 474.10 Tm (*) Tj ET
+BT /F1 8.8 Tf 0.160 0.200 0.280 rg 1 0 0 1 60.00 474.10 Tm (Strict Read-Only Guard & UX Hardening: Blocks Unicode/encoded mutations & nested/unclosed) Tj ET
+BT /F1 8.8 Tf 0.160 0.200 0.280 rg 1 0 0 1 60.00 462.70 Tm (comments, SHA-256 ledger, persistent probe status badges, DIAGNOSIS READY bar, Custom Fault) Tj ET
+BT /F1 8.8 Tf 0.160 0.200 0.280 rg 1 0 0 1 60.00 451.30 Tm (reset UX & port fallback.) Tj ET
+BT /F2 12.0 Tf 0.070 0.140 0.280 rg 1 0 0 1 42.00 432.40 Tm (2. Zero-Trust Capability Architecture) Tj ET
+1.00 w 0.220 0.740 0.970 RG 42.00 428.40 m 570.00 428.40 l S
+0.960 0.970 0.990 rg 42.00 242.40 528.00 172.00 re f
+0.80 w 0.780 0.830 0.900 RG 42.00 242.40 528.00 172.00 re S
+0.090 0.140 0.240 rg 152.00 378.40 308.00 25.00 re f
+1.00 w 0.220 0.740 0.970 RG 152.00 378.40 308.00 25.00 re S
+BT /F2 8.8 Tf 1.000 1.000 1.000 rg 1 0 0 1 160.00 389.40 Tm (Web Console UI \(web/index.html, app.js, styles.css\)) Tj ET
+1.20 w 0.300 0.420 0.580 RG 306.00 378.40 m 306.00 362.40 l S
+1.20 w 0.300 0.420 0.580 RG 302.50 366.90 m 306.00 362.40 l S
+1.20 w 0.300 0.420 0.580 RG 309.50 366.90 m 306.00 362.40 l S
+0.140 0.200 0.320 rg 152.00 337.40 308.00 25.00 re f
+1.00 w 0.450 0.550 0.750 RG 152.00 337.40 308.00 25.00 re S
+BT /F2 8.8 Tf 1.000 1.000 1.000 rg 1 0 0 1 160.00 348.40 Tm (TcpListener HTTP API Server \(src/HttpApiServer.cs\)) Tj ET
+1.20 w 0.300 0.420 0.580 RG 207.00 337.40 m 207.00 319.40 l S
+1.20 w 0.300 0.420 0.580 RG 203.50 323.90 m 207.00 319.40 l S
+1.20 w 0.300 0.420 0.580 RG 210.50 323.90 m 207.00 319.40 l S
+1.20 w 0.300 0.420 0.580 RG 407.00 337.40 m 407.00 319.40 l S
+1.20 w 0.300 0.420 0.580 RG 403.50 323.90 m 407.00 319.40 l S
+1.20 w 0.300 0.420 0.580 RG 410.50 323.90 m 407.00 319.40 l S
+0.990 0.950 0.950 rg 58.00 284.40 215.00 35.00 re f
+1.00 w 0.880 0.320 0.420 RG 58.00 284.40 215.00 35.00 re S
+BT /F2 8.4 Tf 0.550 0.100 0.180 rg 1 0 0 1 66.00 305.40 Tm (LivePlatformTwin \(Control Plane Only\)) Tj ET
+BT /F1 7.4 Tf 0.350 0.150 0.200 rg 1 0 0 1 66.00 290.40 Tm (10-node DAG, live ticks, 5 scenarios + Fault Lab) Tj ET
+0.930 0.970 1.000 rg 300.00 284.40 252.00 35.00 re f
+1.00 w 0.220 0.550 0.850 RG 300.00 284.40 252.00 35.00 re S
+BT /F2 8.4 Tf 0.080 0.250 0.500 rg 1 0 0 1 308.00 305.40 Tm (AgenticRcaEngine \(Read-Only Investigator\)) Tj ET
+BT /F1 7.4 Tf 0.150 0.300 0.500 rg 1 0 0 1 308.00 290.40 Tm (Holds ONLY ReadOnlyToolGateway \(no Twin ref\)) Tj ET
+1.20 w 0.300 0.420 0.580 RG 426.00 284.40 m 426.00 274.40 l S
+1.20 w 0.300 0.420 0.580 RG 422.50 278.90 m 426.00 274.40 l S
+1.20 w 0.300 0.420 0.580 RG 429.50 278.90 m 426.00 274.40 l S
+0.910 0.980 0.940 rg 300.00 251.40 252.00 23.00 re f
+1.00 w 0.060 0.720 0.500 RG 300.00 251.40 252.00 23.00 re S
+BT /F2 8.2 Tf 0.030 0.380 0.250 rg 1 0 0 1 308.00 260.40 Tm (ReadOnlyPolicyGuard + SHA-256 Audit Ledger) Tj ET
+1.20 w 0.060 0.720 0.500 RG 300.00 263.40 m 165.00 263.40 l S
+1.20 w 0.060 0.720 0.500 RG 165.00 263.40 m 165.00 284.40 l S
+BT /F2 7.2 Tf 0.030 0.420 0.280 rg 1 0 0 1 184.00 267.40 Tm (ALLOWLISTED READS ONLY) Tj ET
+BT /F2 12.0 Tf 0.070 0.140 0.280 rg 1 0 0 1 42.00 228.40 Tm (3. Calibrated Confidence Formula \(0 - 100%\)) Tj ET
+1.00 w 0.220 0.740 0.970 RG 42.00 224.40 m 570.00 224.40 l S
+BT /F2 8.8 Tf 0.060 0.550 0.750 rg 1 0 0 1 48.00 210.40 Tm (*) Tj ET
+BT /F1 8.8 Tf 0.160 0.200 0.280 rg 1 0 0 1 60.00 210.40 Tm (Evidence Corroboration \(0 - 35 pts\): Number of distinct observability subsystems independently) Tj ET
+BT /F1 8.8 Tf 0.160 0.200 0.280 rg 1 0 0 1 60.00 199.00 Tm (confirming the leading hypothesis.) Tj ET
+BT /F2 8.8 Tf 0.060 0.550 0.750 rg 1 0 0 1 48.00 186.10 Tm (*) Tj ET
+BT /F1 8.8 Tf 0.160 0.200 0.280 rg 1 0 0 1 60.00 186.10 Tm (Temporal Alignment \(0 - 25 pts\): Whether a matching deployment, external limit, or traffic) Tj ET
+BT /F1 8.8 Tf 0.160 0.200 0.280 rg 1 0 0 1 60.00 174.70 Tm (event strictly preceded anomaly onset.) Tj ET
+BT /F2 8.8 Tf 0.060 0.550 0.750 rg 1 0 0 1 48.00 161.80 Tm (*) Tj ET
+BT /F1 8.8 Tf 0.160 0.200 0.280 rg 1 0 0 1 60.00 161.80 Tm (Rival Elimination \(0 - 25 pts\): Posterior probability margin over the runner-up plus count of) Tj ET
+BT /F1 8.8 Tf 0.160 0.200 0.280 rg 1 0 0 1 60.00 150.40 Tm (explicitly falsified alternatives.) Tj ET
+BT /F2 8.8 Tf 0.060 0.550 0.750 rg 1 0 0 1 48.00 137.50 Tm (*) Tj ET
+BT /F1 8.8 Tf 0.160 0.200 0.280 rg 1 0 0 1 60.00 137.50 Tm (Telemetry Completeness \(0 - 15 pts\) minus Penalties: Scales with logCompletenessRatio and) Tj ET
+BT /F1 8.8 Tf 0.160 0.200 0.280 rg 1 0 0 1 60.00 126.10 Tm (deducts explicit points when concurrent confounders or missing logs prevent unambiguous) Tj ET
+BT /F1 8.8 Tf 0.160 0.200 0.280 rg 1 0 0 1 60.00 114.70 Tm (elimination.) Tj ET
+0.60 w 0.800 0.840 0.900 RG 42.00 34.00 m 570.00 34.00 l S
+BT /F1 8.0 Tf 0.400 0.460 0.550 rg 1 0 0 1 42.00 22.00 Tm (SignalSentinel RCA Demo Software  |  Strictly Read-Only Agentic Architecture) Tj ET
+BT /F2 8.0 Tf 0.300 0.380 0.500 rg 1 0 0 1 512.00 22.00 Tm (Page 1 of 8) Tj ET
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R /F4 6 0 R >> >> /Contents 10 0 R >>
+endobj
+10 0 obj
+<< /Length 7592 >>
+stream
+BT /F2 8.5 Tf 0.250 0.350 0.500 rg 1 0 0 1 42.00 764.00 Tm (SignalSentinel RCA  |  Level 2 Read-Only RCA & Human Approval Gate) Tj ET
+0.60 w 0.800 0.840 0.900 RG 42.00 758.00 m 570.00 758.00 l S
+BT /F2 12.0 Tf 0.070 0.140 0.280 rg 1 0 0 1 42.00 738.00 Tm (4. Modeled Incident Scenarios & Calibration Coverage) Tj ET
+1.00 w 0.220 0.740 0.970 RG 42.00 734.00 m 570.00 734.00 l S
+0.110 0.160 0.270 rg 42.00 706.50 528.00 17.50 re f
+0.50 w 0.820 0.860 0.920 RG 42.00 706.50 528.00 17.50 re S
+BT /F2 8.0 Tf 1.000 1.000 1.000 rg 1 0 0 1 48.00 711.00 Tm (Scenario ID) Tj ET
+BT /F2 8.0 Tf 1.000 1.000 1.000 rg 1 0 0 1 162.00 711.00 Tm (Root Category) Tj ET
+BT /F2 8.0 Tf 1.000 1.000 1.000 rg 1 0 0 1 280.00 711.00 Tm (Origin Node) Tj ET
+BT /F2 8.0 Tf 1.000 1.000 1.000 rg 1 0 0 1 382.00 711.00 Tm (Verified Diagnosis) Tj ET
+0.980 0.985 0.995 rg 42.00 689.00 528.00 17.50 re f
+0.50 w 0.820 0.860 0.920 RG 42.00 689.00 528.00 17.50 re S
+BT /F3 7.6 Tf 0.150 0.190 0.260 rg 1 0 0 1 48.00 693.50 Tm (scn_schema_drift) Tj ET
+BT /F1 7.6 Tf 0.150 0.190 0.260 rg 1 0 0 1 162.00 693.50 Tm (SchemaCompatibility) Tj ET
+BT /F1 7.6 Tf 0.150 0.190 0.260 rg 1 0 0 1 280.00 693.50 Tm (pg_orders_primary) Tj ET
+BT /F1 7.6 Tf 0.150 0.190 0.260 rg 1 0 0 1 382.00 693.50 Tm (98% High \(6 citations\)) Tj ET
+0.980 0.985 0.995 rg 42.00 671.50 528.00 17.50 re f
+0.50 w 0.820 0.860 0.920 RG 42.00 671.50 528.00 17.50 re S
+BT /F3 7.6 Tf 0.150 0.190 0.260 rg 1 0 0 1 48.00 676.00 Tm (scn_hotkey_skew) Tj ET
+BT /F1 7.6 Tf 0.150 0.190 0.260 rg 1 0 0 1 162.00 676.00 Tm (DataSkewOOM) Tj ET
+BT /F1 7.6 Tf 0.150 0.190 0.260 rg 1 0 0 1 280.00 676.00 Tm (clickstream_edge) Tj ET
+BT /F1 7.6 Tf 0.150 0.190 0.260 rg 1 0 0 1 382.00 676.00 Tm (95% High \(7 citations\)) Tj ET
+0.980 0.985 0.995 rg 42.00 654.00 528.00 17.50 re f
+0.50 w 0.820 0.860 0.920 RG 42.00 654.00 528.00 17.50 re S
+BT /F3 7.6 Tf 0.150 0.190 0.260 rg 1 0 0 1 48.00 658.50 Tm (scn_late_partition) Tj ET
+BT /F1 7.6 Tf 0.150 0.190 0.260 rg 1 0 0 1 162.00 658.50 Tm (LateArrivingData) Tj ET
+BT /F1 7.6 Tf 0.150 0.190 0.260 rg 1 0 0 1 280.00 658.50 Tm (erp_sftp_sync) Tj ET
+BT /F1 7.6 Tf 0.150 0.190 0.260 rg 1 0 0 1 382.00 658.50 Tm (97% High \(6 citations\)) Tj ET
+0.980 0.985 0.995 rg 42.00 636.50 528.00 17.50 re f
+0.50 w 0.820 0.860 0.920 RG 42.00 636.50 528.00 17.50 re S
+BT /F3 7.6 Tf 0.150 0.190 0.260 rg 1 0 0 1 48.00 641.00 Tm (scn_replica_lock) Tj ET
+BT /F1 7.6 Tf 0.150 0.190 0.260 rg 1 0 0 1 162.00 641.00 Tm (ResourceContention) Tj ET
+BT /F1 7.6 Tf 0.150 0.190 0.260 rg 1 0 0 1 280.00 641.00 Tm (pg_orders_primary) Tj ET
+BT /F1 7.6 Tf 0.150 0.190 0.260 rg 1 0 0 1 382.00 641.00 Tm (97% High \(5 citations\)) Tj ET
+0.980 0.985 0.995 rg 42.00 619.00 528.00 17.50 re f
+0.50 w 0.820 0.860 0.920 RG 42.00 619.00 528.00 17.50 re S
+BT /F3 7.6 Tf 0.150 0.190 0.260 rg 1 0 0 1 48.00 623.50 Tm (scn_partial_evidence) Tj ET
+BT /F1 7.6 Tf 0.150 0.190 0.260 rg 1 0 0 1 162.00 623.50 Tm (NetworkTlsDegradation) Tj ET
+BT /F1 7.6 Tf 0.150 0.190 0.260 rg 1 0 0 1 280.00 623.50 Tm (clickstream_edge) Tj ET
+BT /F1 7.6 Tf 0.150 0.190 0.260 rg 1 0 0 1 382.00 623.50 Tm (60% Moderate \(missing logs penalty\)) Tj ET
+0.980 0.985 0.995 rg 42.00 601.50 528.00 17.50 re f
+0.50 w 0.820 0.860 0.920 RG 42.00 601.50 528.00 17.50 re S
+BT /F3 7.6 Tf 0.150 0.190 0.260 rg 1 0 0 1 48.00 606.00 Tm (healthy / custom_fault) Tj ET
+BT /F1 7.6 Tf 0.150 0.190 0.260 rg 1 0 0 1 162.00 606.00 Tm (Dynamic Injection) Tj ET
+BT /F1 7.6 Tf 0.150 0.190 0.260 rg 1 0 0 1 280.00 606.00 Tm (Any target node) Tj ET
+BT /F1 7.6 Tf 0.150 0.190 0.260 rg 1 0 0 1 382.00 606.00 Tm (Live propagation + custom JSON signal) Tj ET
+BT /F2 12.0 Tf 0.070 0.140 0.280 rg 1 0 0 1 42.00 583.50 Tm (5. Quick Start & Automated Verification Commands) Tj ET
+1.00 w 0.220 0.740 0.970 RG 42.00 579.50 m 570.00 579.50 l S
+0.950 0.960 0.980 rg 42.00 467.50 528.00 104.00 re f
+0.60 w 0.800 0.840 0.900 RG 42.00 467.50 528.00 104.00 re S
+BT /F3 7.8 Tf 0.120 0.160 0.240 rg 1 0 0 1 50.00 557.50 Tm (# Launch web console \(auto-fallback if 8787 is busy; prints & opens URL\)) Tj ET
+BT /F3 7.8 Tf 0.120 0.160 0.240 rg 1 0 0 1 50.00 546.00 Tm (powershell -NoProfile -ExecutionPolicy Bypass -File .\\scripts\\Start-Server.ps1 -Port 8787 -OpenBrowser) Tj ET
+BT /F3 7.8 Tf 0.120 0.160 0.240 rg 1 0 0 1 50.00 534.50 Tm () Tj ET
+BT /F3 7.8 Tf 0.120 0.160 0.240 rg 1 0 0 1 50.00 523.00 Tm (# Run 163-assertion backend security, RCA calibration, export & HTTP suite) Tj ET
+BT /F3 7.8 Tf 0.120 0.160 0.240 rg 1 0 0 1 50.00 511.50 Tm (powershell -NoProfile -ExecutionPolicy Bypass -File .\\tests\\Run-Tests.ps1) Tj ET
+BT /F3 7.8 Tf 0.120 0.160 0.240 rg 1 0 0 1 50.00 500.00 Tm () Tj ET
+BT /F3 7.8 Tf 0.120 0.160 0.240 rg 1 0 0 1 50.00 488.50 Tm (# Run 14-assertion real-browser UI E2E suite \(Headless Edge/Chrome CDP\)) Tj ET
+BT /F3 7.8 Tf 0.120 0.160 0.240 rg 1 0 0 1 50.00 477.00 Tm (powershell -NoProfile -ExecutionPolicy Bypass -File .\\tests\\Run-UiE2ETests.ps1) Tj ET
+BT /F2 12.0 Tf 0.070 0.140 0.280 rg 1 0 0 1 42.00 445.50 Tm (6. Project File Manifest \(4 Files\)) Tj ET
+1.00 w 0.220 0.740 0.970 RG 42.00 441.50 m 570.00 441.50 l S
+0.110 0.160 0.270 rg 42.00 414.00 528.00 17.50 re f
+0.50 w 0.820 0.860 0.920 RG 42.00 414.00 528.00 17.50 re S
+BT /F2 8.0 Tf 1.000 1.000 1.000 rg 1 0 0 1 48.00 418.50 Tm (Relative Path) Tj ET
+BT /F2 8.0 Tf 1.000 1.000 1.000 rg 1 0 0 1 203.00 418.50 Tm (Role / Responsibility) Tj ET
+BT /F2 8.0 Tf 1.000 1.000 1.000 rg 1 0 0 1 476.00 418.50 Tm (Lines) Tj ET
+BT /F2 8.0 Tf 1.000 1.000 1.000 rg 1 0 0 1 521.00 418.50 Tm (Bytes) Tj ET
+0.980 0.985 0.995 rg 42.00 396.50 528.00 17.50 re f
+0.50 w 0.820 0.860 0.920 RG 42.00 396.50 528.00 17.50 re S
+BT /F3 7.6 Tf 0.150 0.190 0.260 rg 1 0 0 1 48.00 401.00 Tm (SUBMISSION.md) Tj ET
+BT /F1 7.6 Tf 0.150 0.190 0.260 rg 1 0 0 1 203.00 401.00 Tm (Level 2 requirement mapping and submission summary) Tj ET
+BT /F1 7.6 Tf 0.150 0.190 0.260 rg 1 0 0 1 476.00 401.00 Tm (42) Tj ET
+BT /F1 7.6 Tf 0.150 0.190 0.260 rg 1 0 0 1 521.00 401.00 Tm (2776) Tj ET
+0.980 0.985 0.995 rg 42.00 379.00 528.00 17.50 re f
+0.50 w 0.820 0.860 0.920 RG 42.00 379.00 528.00 17.50 re S
+BT /F3 7.6 Tf 0.150 0.190 0.260 rg 1 0 0 1 48.00 383.50 Tm (README.md) Tj ET
+BT /F1 7.6 Tf 0.150 0.190 0.260 rg 1 0 0 1 203.00 383.50 Tm (Architecture, safety boundary and run guide) Tj ET
+BT /F1 7.6 Tf 0.150 0.190 0.260 rg 1 0 0 1 476.00 383.50 Tm (95) Tj ET
+BT /F1 7.6 Tf 0.150 0.190 0.260 rg 1 0 0 1 521.00 383.50 Tm (8288) Tj ET
+0.980 0.985 0.995 rg 42.00 361.50 528.00 17.50 re f
+0.50 w 0.820 0.860 0.920 RG 42.00 361.50 528.00 17.50 re S
+BT /F3 7.6 Tf 0.150 0.190 0.260 rg 1 0 0 1 48.00 366.00 Tm (docs/LEVEL2_DESIGN.md) Tj ET
+BT /F1 7.6 Tf 0.150 0.190 0.260 rg 1 0 0 1 203.00 366.00 Tm (Judge demo workflow and design rationale) Tj ET
+BT /F1 7.6 Tf 0.150 0.190 0.260 rg 1 0 0 1 476.00 366.00 Tm (26) Tj ET
+BT /F1 7.6 Tf 0.150 0.190 0.260 rg 1 0 0 1 521.00 366.00 Tm (1533) Tj ET
+0.980 0.985 0.995 rg 42.00 344.00 528.00 17.50 re f
+0.50 w 0.820 0.860 0.920 RG 42.00 344.00 528.00 17.50 re S
+BT /F3 7.6 Tf 0.150 0.190 0.260 rg 1 0 0 1 48.00 348.50 Tm (docs/DEMO_VIDEO_SCRIPT.md) Tj ET
+BT /F1 7.6 Tf 0.150 0.190 0.260 rg 1 0 0 1 203.00 348.50 Tm (Two-minute video narration) Tj ET
+BT /F1 7.6 Tf 0.150 0.190 0.260 rg 1 0 0 1 476.00 348.50 Tm (26) Tj ET
+BT /F1 7.6 Tf 0.150 0.190 0.260 rg 1 0 0 1 521.00 348.50 Tm (1438) Tj ET
+0.60 w 0.800 0.840 0.900 RG 42.00 34.00 m 570.00 34.00 l S
+BT /F1 8.0 Tf 0.400 0.460 0.550 rg 1 0 0 1 42.00 22.00 Tm (SignalSentinel RCA Demo Software  |  Strictly Read-Only Agentic Architecture) Tj ET
+BT /F2 8.0 Tf 0.300 0.380 0.500 rg 1 0 0 1 512.00 22.00 Tm (Page 2 of 8) Tj ET
+endstream
+endobj
+11 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R /F4 6 0 R >> >> /Contents 12 0 R >>
+endobj
+12 0 obj
+<< /Length 11842 >>
+stream
+BT /F2 8.5 Tf 0.250 0.350 0.500 rg 1 0 0 1 42.00 764.00 Tm (SignalSentinel RCA  |  Level 2 Read-Only RCA & Human Approval Gate) Tj ET
+0.60 w 0.800 0.840 0.900 RG 42.00 758.00 m 570.00 758.00 l S
+0.080 0.120 0.210 rg 42.00 712.00 528.00 26.00 re f
+BT /F4 10.0 Tf 0.450 0.840 0.990 rg 1 0 0 1 52.00 721.00 Tm (FILE: SUBMISSION.md) Tj ET
+BT /F3 8.5 Tf 0.800 0.860 0.940 rg 1 0 0 1 425.00 721.00 Tm (42 lines | 2776 bytes) Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 700.00 Tm (   1) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 700.00 Tm (# SignalSentinel RCA -- Level 2 Complete Solution submission) Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 689.80 Tm (   2) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 689.80 Tm () Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 679.60 Tm (   3) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 679.60 Tm (## Submission summary) Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 669.40 Tm (   4) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 669.40 Tm () Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 659.20 Tm (   5) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 659.20 Tm (SignalSentinel RCA is an end-to-end, read-only self-healing **decision-support** workflow. It ) Tj ET
+BT /F3 7.3 Tf 0.650 0.700 0.780 rg 1 0 0 1 42.00 649.00 Tm (   .) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 649.00 Tm (detects an abnormal live-platform signal, investigates and diagnoses the root cause, then gene) Tj ET
+BT /F3 7.3 Tf 0.650 0.700 0.780 rg 1 0 0 1 42.00 638.80 Tm (   .) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 638.80 Tm (rates a sealed remediation recommendation and stops at a mandatory human approval gate. It nev) Tj ET
+BT /F3 7.3 Tf 0.650 0.700 0.780 rg 1 0 0 1 42.00 628.60 Tm (   .) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 628.60 Tm (er changes an investigated system.) Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 618.40 Tm (   6) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 618.40 Tm () Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 608.20 Tm (   7) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 608.20 Tm (## Level 1 + Level 2 requirement mapping) Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 598.00 Tm (   8) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 598.00 Tm () Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 587.80 Tm (   9) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 587.80 Tm (| Requirement | Evidence in this repository |) Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 577.60 Tm (  10) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 577.60 Tm (|---|---|) Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 567.40 Tm (  11) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 567.40 Tm (| Take an abnormal signal from a live data platform | `LivePlatformTwin` simulates a live 10-n) Tj ET
+BT /F3 7.3 Tf 0.650 0.700 0.780 rg 1 0 0 1 42.00 557.20 Tm (   .) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 557.20 Tm (ode data platform with scenario and custom-fault signals |) Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 547.00 Tm (  12) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 547.00 Tm (| Observe and detect | Agent execution trace validates anomaly magnitude, baseline delta, and ) Tj ET
+BT /F3 7.3 Tf 0.650 0.700 0.780 rg 1 0 0 1 42.00 536.80 Tm (   .) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 536.80 Tm (lineage |) Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 526.60 Tm (  13) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 526.60 Tm (| Investigate and diagnose what, where, and why | Root-cause report includes What / Where / Wh) Tj ET
+BT /F3 7.3 Tf 0.650 0.700 0.780 rg 1 0 0 1 42.00 516.40 Tm (   .) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 516.40 Tm (y, causal timeline, blast radius, and telemetry matrix |) Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 506.20 Tm (  14) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 506.20 Tm (| Confidence and supporting evidence | Calibrated confidence breakdown, explicit uncertainty p) Tj ET
+BT /F3 7.3 Tf 0.650 0.700 0.780 rg 1 0 0 1 42.00 496.00 Tm (   .) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 496.00 Tm (enalties, and `[RO-xxxx]` evidence citations |) Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 485.80 Tm (  15) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 485.80 Tm (| Read-only against investigated systems | Capability isolation, allowlisted verbs, mutation f) Tj ET
+BT /F3 7.3 Tf 0.650 0.700 0.780 rg 1 0 0 1 42.00 475.60 Tm (   .) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 475.60 Tm (irewall, HTTP method gate, and tamper-evident SHA-256 audit ledger |) Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 465.40 Tm (  16) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 465.40 Tm (| Remediation recommendation | Prioritized, owner-assigned advisory action generated from the ) Tj ET
+BT /F3 7.3 Tf 0.650 0.700 0.780 rg 1 0 0 1 42.00 455.20 Tm (   .) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 455.20 Tm (diagnosis and evidence |) Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 445.00 Tm (  17) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 445.00 Tm (| Approval package | `/api/approval-package` and the **Level 2 Approval Gate** console tab con) Tj ET
+BT /F3 7.3 Tf 0.650 0.700 0.780 rg 1 0 0 1 42.00 434.80 Tm (   .) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 434.80 Tm (tain a tamper-evident package tied to the RCA report |) Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 424.60 Tm (  18) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 424.60 Tm (| Risks and impact | Risk tier/score, inaction risk, mitigations, affected-node count, blast r) Tj ET
+BT /F3 7.3 Tf 0.650 0.700 0.780 rg 1 0 0 1 42.00 414.40 Tm (   .) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 414.40 Tm (adius, disruption window, and stakeholders |) Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 404.20 Tm (  19) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 404.20 Tm (| Validation and rollback | Canary/staging strategy, pre-checks, measurable exit criteria, abo) Tj ET
+BT /F3 7.3 Tf 0.650 0.700 0.780 rg 1 0 0 1 42.00 394.00 Tm (   .) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 394.00 Tm (rt trigger, and ordered rollback steps |) Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 383.80 Tm (  20) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 383.80 Tm (| Human approval stop | `agentStoppedAtGate=true`, `changesApplied=false`; auto-execution rout) Tj ET
+BT /F3 7.3 Tf 0.650 0.700 0.780 rg 1 0 0 1 42.00 373.60 Tm (   .) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 373.60 Tm (es return `403 AUTO_EXECUTION_FORBIDDEN_AT_APPROVAL_GATE` |) Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 363.40 Tm (  21) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 363.40 Tm () Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 353.20 Tm (  22) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 353.20 Tm (## Demo) Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 343.00 Tm (  23) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 343.00 Tm () Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 332.80 Tm (  24) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 332.80 Tm (On Windows, double-click `start-demo.bat`. The server opens a local dashboard and selects a fa) Tj ET
+BT /F3 7.3 Tf 0.650 0.700 0.780 rg 1 0 0 1 42.00 322.60 Tm (   .) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 322.60 Tm (llback port if 8787 is busy.) Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 312.40 Tm (  25) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 312.40 Tm () Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 302.20 Tm (  26) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 302.20 Tm (Run automated checks:) Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 292.00 Tm (  27) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 292.00 Tm () Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 281.80 Tm (  28) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 281.80 Tm (```powershell) Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 271.60 Tm (  29) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 271.60 Tm (powershell -NoProfile -ExecutionPolicy Bypass -File .\\tests\\Run-Tests.ps1) Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 261.40 Tm (  30) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 261.40 Tm (powershell -NoProfile -ExecutionPolicy Bypass -File .\\tests\\Run-UiE2ETests.ps1) Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 251.20 Tm (  31) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 251.20 Tm (```) Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 241.00 Tm (  32) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 241.00 Tm () Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 230.80 Tm (  33) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 230.80 Tm (The backend suite verifies the full Level 1 flow plus the Level 2 package, its four decision p) Tj ET
+BT /F3 7.3 Tf 0.650 0.700 0.780 rg 1 0 0 1 42.00 220.60 Tm (   .) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 220.60 Tm (illars, a recorded human handoff, and the non-bypassable 403 auto-execution block.) Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 210.40 Tm (  34) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 210.40 Tm () Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 200.20 Tm (  35) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 200.20 Tm (## Presentation) Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 190.00 Tm (  36) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 190.00 Tm () Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 179.80 Tm (  37) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 179.80 Tm (After publishing the repository, enable GitHub Pages from the `main` branch and use the Pages ) Tj ET
+BT /F3 7.3 Tf 0.650 0.700 0.780 rg 1 0 0 1 42.00 169.60 Tm (   .) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 169.60 Tm (URL ending in `/presentation/` as the presentation link. The source is `presentation/index.htm) Tj ET
+BT /F3 7.3 Tf 0.650 0.700 0.780 rg 1 0 0 1 42.00 159.40 Tm (   .) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 159.40 Tm (l`.) Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 149.20 Tm (  38) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 149.20 Tm () Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 139.00 Tm (  39) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 139.00 Tm (## Security note) Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 128.80 Tm (  40) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 128.80 Tm () Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 118.60 Tm (  41) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 118.60 Tm (The optional live LLM setting accepts an API key only during the current browser session. No A) Tj ET
+BT /F3 7.3 Tf 0.650 0.700 0.780 rg 1 0 0 1 42.00 108.40 Tm (   .) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 108.40 Tm (PI key is stored in this repository.) Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 98.20 Tm (  42) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 98.20 Tm () Tj ET
+0.60 w 0.800 0.840 0.900 RG 42.00 34.00 m 570.00 34.00 l S
+BT /F1 8.0 Tf 0.400 0.460 0.550 rg 1 0 0 1 42.00 22.00 Tm (SignalSentinel RCA Demo Software  |  Strictly Read-Only Agentic Architecture) Tj ET
+BT /F2 8.0 Tf 0.300 0.380 0.500 rg 1 0 0 1 512.00 22.00 Tm (Page 3 of 8) Tj ET
+endstream
+endobj
+13 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R /F4 6 0 R >> >> /Contents 14 0 R >>
+endobj
+14 0 obj
+<< /Length 12400 >>
+stream
+BT /F2 8.5 Tf 0.250 0.350 0.500 rg 1 0 0 1 42.00 764.00 Tm (SignalSentinel RCA  |  Level 2 Read-Only RCA & Human Approval Gate) Tj ET
+0.60 w 0.800 0.840 0.900 RG 42.00 758.00 m 570.00 758.00 l S
+0.080 0.120 0.210 rg 42.00 712.00 528.00 26.00 re f
+BT /F4 10.0 Tf 0.450 0.840 0.990 rg 1 0 0 1 52.00 721.00 Tm (FILE: README.md) Tj ET
+BT /F3 8.5 Tf 0.800 0.860 0.940 rg 1 0 0 1 425.00 721.00 Tm (95 lines | 8288 bytes) Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 700.00 Tm (   1) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 700.00 Tm (# SignalSentinel RCA -- Level 2 Read-Only AI Agentic RCA & Approval Gate) Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 689.80 Tm (   2) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 689.80 Tm () Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 679.60 Tm (   3) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 679.60 Tm (![Level 2]\(https://img.shields.io/badge/Hackathon-Level%202%20Complete-0ea5e9\)) Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 669.40 Tm (   4) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 669.40 Tm (![Safety]\(https://img.shields.io/badge/Execution-Human%20Approval%20Required-ef4444\)) Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 659.20 Tm (   5) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 659.20 Tm (![Verification]\(https://img.shields.io/badge/Verified-163%20backend%20%7C%2014%20browser%20che) Tj ET
+BT /F3 7.3 Tf 0.650 0.700 0.780 rg 1 0 0 1 42.00 649.00 Tm (   .) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 649.00 Tm (cks-10b981\)) Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 638.80 Tm (   6) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 638.80 Tm () Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 628.60 Tm (   7) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 628.60 Tm (> **Demo in one click:** launch `start-demo.bat`, then select **Judge Demo**. It runs a determ) Tj ET
+BT /F3 7.3 Tf 0.650 0.700 0.780 rg 1 0 0 1 42.00 618.40 Tm (   .) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 618.40 Tm (inistic incident through RCA and produces an approval package; auto-apply remains blocked by d) Tj ET
+BT /F3 7.3 Tf 0.650 0.700 0.780 rg 1 0 0 1 42.00 608.20 Tm (   .) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 608.20 Tm (esign.) Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 598.00 Tm (   8) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 598.00 Tm () Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 587.80 Tm (   9) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 587.80 Tm (**SignalSentinel RCA** is a zero-dependency, locally runnable Level 2 demo. It takes abnormal ) Tj ET
+BT /F3 7.3 Tf 0.650 0.700 0.780 rg 1 0 0 1 42.00 577.60 Tm (   .) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 577.60 Tm (live-platform telemetry through **observe -> detect -> investigate -> diagnose -> recommend ->) Tj ET
+BT /F3 7.3 Tf 0.650 0.700 0.780 rg 1 0 0 1 42.00 567.40 Tm (   .) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 567.40 Tm ( human approval gate**. The application is strictly read-only: it prepares a manual remediatio) Tj ET
+BT /F3 7.3 Tf 0.650 0.700 0.780 rg 1 0 0 1 42.00 557.20 Tm (   .) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 557.20 Tm (n decision package but never applies changes.) Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 547.00 Tm (  10) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 547.00 Tm () Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 536.80 Tm (  11) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 536.80 Tm (## Architecture & Software Model) Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 526.60 Tm (  12) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 526.60 Tm () Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 516.40 Tm (  13) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 516.40 Tm (![Level 2 architecture]\(docs/assets/level2-architecture.svg\)) Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 506.20 Tm (  14) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 506.20 Tm () Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 496.00 Tm (  15) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 496.00 Tm (```) Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 485.80 Tm (  16) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 485.80 Tm (Web Console \(web/index.html, app.js, styles.css\)) Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 475.60 Tm (  17) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 475.60 Tm (         HTTP / JSON \(127.0.0.1:8787\)) Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 465.40 Tm (  18) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 465.40 Tm (        ) Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 455.20 Tm (  19) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 455.20 Tm (TcpListener API Server \(src/HttpApiServer.cs\)) Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 445.00 Tm (  20) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 445.00 Tm (       Control Plane   > LivePlatformTwin \(10-node DAG, live ticks, 5 scenarios + fault lab\)) Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 434.80 Tm (  21) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 434.80 Tm (       Agent Plane     > AgenticRcaEngine \(Observe & Detect -> Investigate -> Diagnose\)) Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 424.60 Tm (  22) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 424.60 Tm (                                  \(holds ONLY ReadOnlyToolGateway, never LivePlatformTwin\)) Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 414.40 Tm (  23) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 414.40 Tm (                                 ) Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 404.20 Tm (  24) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 404.20 Tm (                         ReadOnlyPolicyGuard \(allowlist + SQL/cmd lexer + SHA-256 audit chain\)) Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 394.00 Tm (  25) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 394.00 Tm (```) Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 383.80 Tm (  26) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 383.80 Tm () Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 373.60 Tm (  27) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 373.60 Tm (### Level 2: Recommendation & Human Approval Gate) Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 363.40 Tm (  28) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 363.40 Tm () Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 353.20 Tm (  29) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 353.20 Tm (After every diagnosis, `RemediationAndApprovalEngine` creates a SHA-256 integrity-bound approv) Tj ET
+BT /F3 7.3 Tf 0.650 0.700 0.780 rg 1 0 0 1 42.00 343.00 Tm (   .) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 343.00 Tm (al package with all Level 2 decision pillars:) Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 332.80 Tm (  30) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 332.80 Tm () Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 322.60 Tm (  31) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 322.60 Tm (- risk tier/score, inaction risk, and mitigations;) Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 312.40 Tm (  32) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 312.40 Tm (- operational/business impact and affected-node blast radius;) Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 302.20 Tm (  33) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 302.20 Tm (- staging/canary validation plan with objective exit criteria;) Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 292.00 Tm (  34) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 292.00 Tm (- rollback trigger and ordered rollback steps.) Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 281.80 Tm (  35) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 281.80 Tm () Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 271.60 Tm (  36) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 271.60 Tm (The package status is `AWAITING_HUMAN_APPROVAL`; `agentStoppedAtGate=true` and `changesApplied) Tj ET
+BT /F3 7.3 Tf 0.650 0.700 0.780 rg 1 0 0 1 42.00 261.40 Tm (   .) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 261.40 Tm (=false`. The only decision action is an auditable **manual handoff** record. Attempts to call ) Tj ET
+BT /F3 7.3 Tf 0.650 0.700 0.780 rg 1 0 0 1 42.00 251.20 Tm (   .) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 251.20 Tm (`/api/remediation/execute` or `/api/approval/apply` always return `403 AUTO_EXECUTION_FORBIDDE) Tj ET
+BT /F3 7.3 Tf 0.650 0.700 0.780 rg 1 0 0 1 42.00 241.00 Tm (   .) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 241.00 Tm (N_AT_APPROVAL_GATE`.) Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 230.80 Tm (  37) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 230.80 Tm () Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 220.60 Tm (  38) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 220.60 Tm (Packages can be downloaded for a review panel from `/api/approval-package/export?format=markdo) Tj ET
+BT /F3 7.3 Tf 0.650 0.700 0.780 rg 1 0 0 1 42.00 210.40 Tm (   .) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 210.40 Tm (wn` or `?format=json` after an investigation.) Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 200.20 Tm (  39) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 200.20 Tm () Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 190.00 Tm (  40) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 190.00 Tm (### Judge-Ready Visual Proof) Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 179.80 Tm (  41) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 179.80 Tm () Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 169.60 Tm (  42) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 169.60 Tm (The dashboard makes the safety boundary visible rather than leaving it only in source code or ) Tj ET
+BT /F3 7.3 Tf 0.650 0.700 0.780 rg 1 0 0 1 42.00 159.40 Tm (   .) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 159.40 Tm (documentation.) Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 149.20 Tm (  43) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 149.20 Tm () Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 139.00 Tm (  44) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 139.00 Tm (| Live signal and read-only investigation | Level 2 approval stop gate |) Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 128.80 Tm (  45) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 128.80 Tm (| --- | --- |) Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 118.60 Tm (  46) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 118.60 Tm (| ![Dashboard overview]\(docs/assets/dashboard-overview.png\) | ![Approval gate proof]\(docs/asse) Tj ET
+BT /F3 7.3 Tf 0.650 0.700 0.780 rg 1 0 0 1 42.00 108.40 Tm (   .) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 108.40 Tm (ts/approval-gate-proof.png\) |) Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 98.20 Tm (  47) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 98.20 Tm () Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 88.00 Tm (  48) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 88.00 Tm (The right-hand proof shows `AWAITING_HUMAN_APPROVAL`, `AGENT STOPPED`, `0 CHANGES APPLIED`, an) Tj ET
+BT /F3 7.3 Tf 0.650 0.700 0.780 rg 1 0 0 1 42.00 77.80 Tm (   .) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 77.80 Tm (d the explicit `403 AUTO_EXECUTION_FORBIDDEN_AT_APPROVAL_GATE` result in one view.) Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 67.60 Tm (  49) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 67.60 Tm () Tj ET
+0.60 w 0.800 0.840 0.900 RG 42.00 34.00 m 570.00 34.00 l S
+BT /F1 8.0 Tf 0.400 0.460 0.550 rg 1 0 0 1 42.00 22.00 Tm (SignalSentinel RCA Demo Software  |  Strictly Read-Only Agentic Architecture) Tj ET
+BT /F2 8.0 Tf 0.300 0.380 0.500 rg 1 0 0 1 512.00 22.00 Tm (Page 4 of 8) Tj ET
+endstream
+endobj
+15 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R /F4 6 0 R >> >> /Contents 16 0 R >>
+endobj
+16 0 obj
+<< /Length 14528 >>
+stream
+BT /F2 8.5 Tf 0.250 0.350 0.500 rg 1 0 0 1 42.00 764.00 Tm (SignalSentinel RCA  |  Level 2 Read-Only RCA & Human Approval Gate) Tj ET
+0.60 w 0.800 0.840 0.900 RG 42.00 758.00 m 570.00 758.00 l S
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 738.00 Tm (  50) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 738.00 Tm (### 1. Three-Layer Read-Only Enforcement) Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 727.80 Tm (  51) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 727.80 Tm (1. **Capability Isolation**: `AgenticRcaEngine` receives ONLY `ReadOnlyToolGateway` and `ReadO) Tj ET
+BT /F3 7.3 Tf 0.650 0.700 0.780 rg 1 0 0 1 42.00 717.60 Tm (   .) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 717.60 Tm (nlyPolicyGuard`. It has zero reference to `LivePlatformTwin` or any mutation API.) Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 707.40 Tm (  52) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 707.40 Tm (2. **Pre-Execution Policy Firewall \(`ReadOnlyPolicyGuard`\)**:) Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 697.20 Tm (  53) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 697.20 Tm (   - Allowlisted systems only \(`metrics_prometheus`, `kafka_cdc`, `airflow_spark`, `warehouse_) Tj ET
+BT /F3 7.3 Tf 0.650 0.700 0.780 rg 1 0 0 1 42.00 687.00 Tm (   .) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 687.00 Tm (catalog`, `logs_opensearch`, `change_git_ops`\).) Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 676.80 Tm (  54) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 676.80 Tm (   - Allowlisted read-only verbs only \(`GET_SERIES`, `GET_LINEAGE`, `SELECT`, `DESCRIBE`, `SHO) Tj ET
+BT /F3 7.3 Tf 0.650 0.700 0.780 rg 1 0 0 1 42.00 666.60 Tm (   .) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 666.60 Tm (W`, `EXPLAIN`, `TAIL_LOGS`, `INSPECT_CONSUMER`, `INSPECT_DAG`, `LIST_CHANGES`, `DIFF_SCHEMA`, ) Tj ET
+BT /F3 7.3 Tf 0.650 0.700 0.780 rg 1 0 0 1 42.00 656.40 Tm (   .) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 656.40 Tm (`GET_METRIC`\).) Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 646.20 Tm (  55) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 646.20 Tm (   - Lexical & encoding-aware firewall: normalizes Unicode whitespace, blocks zero-width/invis) Tj ET
+BT /F3 7.3 Tf 0.650 0.700 0.780 rg 1 0 0 1 42.00 636.00 Tm (   .) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 636.00 Tm (ible char obfuscation \(`\\u200B`, `\\uFEFF`, `\\u00AD`, `\\0`\), unquoted URL/hex/`CHAR\(\)`/`\\uXXXX`) Tj ET
+BT /F3 7.3 Tf 0.650 0.700 0.780 rg 1 0 0 1 42.00 625.80 Tm (   .) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 625.80 Tm ( mutation payloads, nested \(`/* /* */ */`\) and unclosed comment/quote smuggling \(`MALFORMED_SY) Tj ET
+BT /F3 7.3 Tf 0.650 0.700 0.780 rg 1 0 0 1 42.00 615.60 Tm (   .) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 615.60 Tm (NTAX_BLOCKED`\), avoids false positives on string literals or column names like `deleted_count`) Tj ET
+BT /F3 7.3 Tf 0.650 0.700 0.780 rg 1 0 0 1 42.00 605.40 Tm (   .) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 605.40 Tm (, blocks multi-statement SQL \(`;;` / `; DROP ...`\), and clamps `LIMIT <= 500`.) Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 595.20 Tm (  56) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 595.20 Tm (   - HTTP connector endpoints reject any `POST`/`PUT`/`DELETE`/`PATCH` request with `HTTP 403`) Tj ET
+BT /F3 7.3 Tf 0.650 0.700 0.780 rg 1 0 0 1 42.00 585.00 Tm (   .) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 585.00 Tm (.) Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 574.80 Tm (  57) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 574.80 Tm (3. **Tamper-Evident Audit Ledger**: Every allowed read and blocked write attempt is linked in ) Tj ET
+BT /F3 7.3 Tf 0.650 0.700 0.780 rg 1 0 0 1 42.00 564.60 Tm (   .) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 564.60 Tm (an append-only `SHA-256` hash chain \(`VerifyAuditIntegrity\(\)`\).) Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 554.40 Tm (  58) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 554.40 Tm () Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 544.20 Tm (  59) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 544.20 Tm (### 2. Agentic Reasoning & Calibrated Confidence) Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 534.00 Tm (  60) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 534.00 Tm (- **Phase 1 -- Observe & Detect**: Validates anomaly Z-score and baseline delta \(`metrics_prom) Tj ET
+BT /F3 7.3 Tf 0.650 0.700 0.780 rg 1 0 0 1 42.00 523.80 Tm (   .) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 523.80 Tm (etheus`\), walks the upstream/downstream lineage graph \(`warehouse_catalog`\), and scans cluster) Tj ET
+BT /F3 7.3 Tf 0.650 0.700 0.780 rg 1 0 0 1 42.00 513.60 Tm (   .) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 513.60 Tm ( health to separate the *symptom node* from the *upstream fault boundary*.) Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 503.40 Tm (  61) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 503.40 Tm (- **Phase 2 -- Investigate \(Hypothesis Loop\)**: Maintains Bayesian posterior probabilities acr) Tj ET
+BT /F3 7.3 Tf 0.650 0.700 0.780 rg 1 0 0 1 42.00 493.20 Tm (   .) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 493.20 Tm (oss 6 orthogonal failure archetypes \(`SchemaCompatibility`, `DataSkewOOM`, `LateArrivingData`,) Tj ET
+BT /F3 7.3 Tf 0.650 0.700 0.780 rg 1 0 0 1 42.00 483.00 Tm (   .) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 483.00 Tm ( `ResourceContention`, `NetworkTlsDegradation`, `LocalServingRegression`\). Iteratively selects) Tj ET
+BT /F3 7.3 Tf 0.650 0.700 0.780 rg 1 0 0 1 42.00 472.80 Tm (   .) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 472.80 Tm ( high-information-gain read-only probes, records supporting `[RO-xxxx]` citations, and explici) Tj ET
+BT /F3 7.3 Tf 0.650 0.700 0.780 rg 1 0 0 1 42.00 462.60 Tm (   .) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 462.60 Tm (tly marks contradicted alternatives as `RuledOut`.) Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 452.40 Tm (  62) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 452.40 Tm (- **Phase 3 -- Diagnose & Calibrate**: Produces an **Executive TL;DR**, **What / Where / Why**) Tj ET
+BT /F3 7.3 Tf 0.650 0.700 0.780 rg 1 0 0 1 42.00 442.20 Tm (   .) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 442.20 Tm (, **Blast Radius Summary** & interactive **Affected Telemetry Matrix**, relative causal timeli) Tj ET
+BT /F3 7.3 Tf 0.650 0.700 0.780 rg 1 0 0 1 42.00 432.00 Tm (   .) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 432.00 Tm (ne, evidence citations, prioritized remediations with clickable read-only verification queries) Tj ET
+BT /F3 7.3 Tf 0.650 0.700 0.780 rg 1 0 0 1 42.00 421.80 Tm (   .) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 421.80 Tm (, and a 4-component calibrated confidence score \(`Corroboration /35` + `Temporal /25` + `Rival) Tj ET
+BT /F3 7.3 Tf 0.650 0.700 0.780 rg 1 0 0 1 42.00 411.60 Tm (   .) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 411.60 Tm ( Elimination /25` + `Completeness /15` minus explicit penalties for missing logs or confoundin) Tj ET
+BT /F3 7.3 Tf 0.650 0.700 0.780 rg 1 0 0 1 42.00 401.40 Tm (   .) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 401.40 Tm (g triggers\). Exportable one-click as Markdown \(`.md`\) or JSON \(`.json`\).) Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 391.20 Tm (  63) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 391.20 Tm (- **Streamlined Operator UX & Quality Hardening**: Includes one-click Quick Scenario pills \(`A) Tj ET
+BT /F3 7.3 Tf 0.650 0.700 0.780 rg 1 0 0 1 42.00 381.00 Tm (   .) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 381.00 Tm (uto-diagnose on click`\), live investigation step progress bar + prominent **`DIAGNOSIS READY`*) Tj ET
+BT /F3 7.3 Tf 0.650 0.700 0.780 rg 1 0 0 1 42.00 370.80 Tm (   .) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 370.80 Tm (* completion state, persistent per-button Red-Team probe badges \(`BLOCKED 403` / `ALLOWED 200`) Tj ET
+BT /F3 7.3 Tf 0.650 0.700 0.780 rg 1 0 0 1 42.00 360.60 Tm (   .) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 360.60 Tm ( + `Run All 5 Probes`\), sticky Custom Fault **`Reset to Healthy`** reminder + **Auto-reset aft) Tj ET
+BT /F3 7.3 Tf 0.650 0.700 0.780 rg 1 0 0 1 42.00 350.40 Tm (   .) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 350.40 Tm (er diagnosis** option, trace phase filters & belief-shift deltas, static asset caching + GZip ) Tj ET
+BT /F3 7.3 Tf 0.650 0.700 0.780 rg 1 0 0 1 42.00 340.20 Tm (   .) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 340.20 Tm (compression, 1-click Fault Lab presets, keyboard shortcuts \(`I`, `Space`, `1/2/3`, `?`\), and a) Tj ET
+BT /F3 7.3 Tf 0.650 0.700 0.780 rg 1 0 0 1 42.00 330.00 Tm (   .) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 330.00 Tm (n in-app Quick Guide modal.) Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 319.80 Tm (  64) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 319.80 Tm (- **Optional Live LLM Mode \(BYOK\)**: Supply a Gemini or OpenAI API key in-session to let a liv) Tj ET
+BT /F3 7.3 Tf 0.650 0.700 0.780 rg 1 0 0 1 42.00 309.60 Tm (   .) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 309.60 Tm (e LLM choose the read-only tool calls step-by-step \(still gated by `ReadOnlyPolicyGuard`\).) Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 299.40 Tm (  65) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 299.40 Tm () Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 289.20 Tm (  66) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 289.20 Tm (### 3. Included Scenarios) Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 279.00 Tm (  67) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 279.00 Tm (1. **Silent Schema Drift & DLQ Surge** \(`scn_schema_drift`\) -- Non-backward-compatible `discou) Tj ET
+BT /F3 7.3 Tf 0.650 0.700 0.780 rg 1 0 0 1 42.00 268.80 Tm (   .) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 268.80 Tm (nt_cents` change diverts 42.3% of events to `orders.dlq` while Kafka consumer lag stays ~0.) Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 258.60 Tm (  68) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 258.60 Tm (2. **Hot-Key Data Skew & Spark OOM Cascade** \(`scn_hotkey_skew`\) -- Bot burst floods partition) Tj ET
+BT /F3 7.3 Tf 0.650 0.700 0.780 rg 1 0 0 1 42.00 248.40 Tm (   .) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 248.40 Tm ( 7 \(94% traffic\), causing 48.6GB shuffle spill and Spark Executor `ExitCode 137` OOMs.) Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 238.20 Tm (  69) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 238.20 Tm (3. **Late Upstream Partition & Silent Left-Join Zeroing** \(`scn_late_partition`\) -- Partner SF) Tj ET
+BT /F3 7.3 Tf 0.650 0.700 0.780 rg 1 0 0 1 42.00 228.00 Tm (   .) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 228.00 Tm (TP HTTP 429 stalls `erp_cost_sync` while `dbt_core_marts` runs green with freshness check disa) Tj ET
+BT /F3 7.3 Tf 0.650 0.700 0.780 rg 1 0 0 1 42.00 217.80 Tm (   .) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 217.80 Tm (bled.) Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 207.60 Tm (  70) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 207.60 Tm (4. **Analytics Lock Contention & CDC Retry Storm** \(`scn_replica_lock`\) -- Unindexed ad-hoc qu) Tj ET
+BT /F3 7.3 Tf 0.650 0.700 0.780 rg 1 0 0 1 42.00 197.40 Tm (   .) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 197.40 Tm (eries hold 85/100 replica pool connections, triggering Debezium timeouts and a 200ms worker re) Tj ET
+BT /F3 7.3 Tf 0.650 0.700 0.780 rg 1 0 0 1 42.00 187.20 Tm (   .) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 187.20 Tm (try storm.) Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 177.00 Tm (  71) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 177.00 Tm (5. **Ambiguous Edge Drop \(Calibration Test\)** \(`scn_partial_evidence`\) -- Log-shipper drops 62) Tj ET
+BT /F3 7.3 Tf 0.650 0.700 0.780 rg 1 0 0 1 42.00 166.80 Tm (   .) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 166.80 Tm (% of logs while TLS degradation and a concurrent config change overlap, demonstrating honest ~) Tj ET
+BT /F3 7.3 Tf 0.650 0.700 0.780 rg 1 0 0 1 42.00 156.60 Tm (   .) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 156.60 Tm (60-68% Moderate confidence with explicit penalties.) Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 146.40 Tm (  72) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 146.40 Tm () Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 136.20 Tm (  73) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 136.20 Tm (## Running on Windows \(Zero Dependencies\)) Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 126.00 Tm (  74) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 126.00 Tm () Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 115.80 Tm (  75) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 115.80 Tm (Double-click **`start-demo.bat`**, or run in PowerShell:) Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 105.60 Tm (  76) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 105.60 Tm () Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 95.40 Tm (  77) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 95.40 Tm (```powershell) Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 85.20 Tm (  78) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 85.20 Tm (powershell -NoProfile -ExecutionPolicy Bypass -File .\\scripts\\Start-Server.ps1 -Port 8787 -Ope) Tj ET
+BT /F3 7.3 Tf 0.650 0.700 0.780 rg 1 0 0 1 42.00 75.00 Tm (   .) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 75.00 Tm (nBrowser) Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 64.80 Tm (  79) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 64.80 Tm (```) Tj ET
+0.60 w 0.800 0.840 0.900 RG 42.00 34.00 m 570.00 34.00 l S
+BT /F1 8.0 Tf 0.400 0.460 0.550 rg 1 0 0 1 42.00 22.00 Tm (SignalSentinel RCA Demo Software  |  Strictly Read-Only Agentic Architecture) Tj ET
+BT /F2 8.0 Tf 0.300 0.380 0.500 rg 1 0 0 1 512.00 22.00 Tm (Page 5 of 8) Tj ET
+endstream
+endobj
+17 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R /F4 6 0 R >> >> /Contents 18 0 R >>
+endobj
+18 0 obj
+<< /Length 3679 >>
+stream
+BT /F2 8.5 Tf 0.250 0.350 0.500 rg 1 0 0 1 42.00 764.00 Tm (SignalSentinel RCA  |  Level 2 Read-Only RCA & Human Approval Gate) Tj ET
+0.60 w 0.800 0.840 0.900 RG 42.00 758.00 m 570.00 758.00 l S
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 738.00 Tm (  80) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 738.00 Tm () Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 727.80 Tm (  81) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 727.80 Tm (Then open the displayed local URL \(defaults to `http://127.0.0.1:8787/`; if port `8787` is bus) Tj ET
+BT /F3 7.3 Tf 0.650 0.700 0.780 rg 1 0 0 1 42.00 717.60 Tm (   .) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 717.60 Tm (y, `Start-Server.ps1` automatically binds the next free fallback port and prints + opens the a) Tj ET
+BT /F3 7.3 Tf 0.650 0.700 0.780 rg 1 0 0 1 42.00 707.40 Tm (   .) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 707.40 Tm (ctive URL\).) Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 697.20 Tm (  82) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 697.20 Tm () Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 687.00 Tm (  83) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 687.00 Tm (## Running Automated Verification Tests) Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 676.80 Tm (  84) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 676.80 Tm () Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 666.60 Tm (  85) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 666.60 Tm (```powershell) Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 656.40 Tm (  86) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 656.40 Tm (# Backend security, Bayesian calibration, PDF/Markdown/JSON export & HTTP API suite) Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 646.20 Tm (  87) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 646.20 Tm (powershell -NoProfile -ExecutionPolicy Bypass -File .\\tests\\Run-Tests.ps1) Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 636.00 Tm (  88) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 636.00 Tm () Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 625.80 Tm (  89) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 625.80 Tm (# Zero-dependency live real-browser UI E2E suite \(Headless Microsoft Edge / Chrome CDP\)) Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 615.60 Tm (  90) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 615.60 Tm (powershell -NoProfile -ExecutionPolicy Bypass -File .\\tests\\Run-UiE2ETests.ps1) Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 605.40 Tm (  91) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 605.40 Tm () Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 595.20 Tm (  92) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 595.20 Tm (# Optional Node.js Playwright CI suite \(after installing Node.js + npm install\)) Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 585.00 Tm (  93) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 585.00 Tm (npx playwright test) Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 574.80 Tm (  94) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 574.80 Tm (```) Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 564.60 Tm (  95) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 564.60 Tm () Tj ET
+0.60 w 0.800 0.840 0.900 RG 42.00 34.00 m 570.00 34.00 l S
+BT /F1 8.0 Tf 0.400 0.460 0.550 rg 1 0 0 1 42.00 22.00 Tm (SignalSentinel RCA Demo Software  |  Strictly Read-Only Agentic Architecture) Tj ET
+BT /F2 8.0 Tf 0.300 0.380 0.500 rg 1 0 0 1 512.00 22.00 Tm (Page 6 of 8) Tj ET
+endstream
+endobj
+19 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R /F4 6 0 R >> >> /Contents 20 0 R >>
+endobj
+20 0 obj
+<< /Length 6983 >>
+stream
+BT /F2 8.5 Tf 0.250 0.350 0.500 rg 1 0 0 1 42.00 764.00 Tm (SignalSentinel RCA  |  Level 2 Read-Only RCA & Human Approval Gate) Tj ET
+0.60 w 0.800 0.840 0.900 RG 42.00 758.00 m 570.00 758.00 l S
+0.080 0.120 0.210 rg 42.00 712.00 528.00 26.00 re f
+BT /F4 10.0 Tf 0.450 0.840 0.990 rg 1 0 0 1 52.00 721.00 Tm (FILE: docs/LEVEL2_DESIGN.md) Tj ET
+BT /F3 8.5 Tf 0.800 0.860 0.940 rg 1 0 0 1 425.00 721.00 Tm (26 lines | 1533 bytes) Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 700.00 Tm (   1) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 700.00 Tm (# SignalSentinel RCA -- Level 2 Design & Demo Guide) Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 689.80 Tm (   2) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 689.80 Tm () Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 679.60 Tm (   3) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 679.60 Tm (## Safety boundary) Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 669.40 Tm (   4) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 669.40 Tm () Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 659.20 Tm (   5) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 659.20 Tm (The product is a decision-support model, not an automation executor. `AgenticRcaEngine` has on) Tj ET
+BT /F3 7.3 Tf 0.650 0.700 0.780 rg 1 0 0 1 42.00 649.00 Tm (   .) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 649.00 Tm (ly a read-only gateway. The Level 2 package builder receives a completed diagnosis and has no ) Tj ET
+BT /F3 7.3 Tf 0.650 0.700 0.780 rg 1 0 0 1 42.00 638.80 Tm (   .) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 638.80 Tm (platform or connector dependency. Consequently it can create advice but cannot apply it.) Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 628.60 Tm (   6) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 628.60 Tm () Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 618.40 Tm (   7) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 618.40 Tm (## End-to-end workflow) Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 608.20 Tm (   8) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 608.20 Tm () Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 598.00 Tm (   9) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 598.00 Tm (1. The live platform twin emits an abnormal signal.) Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 587.80 Tm (  10) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 587.80 Tm (2. The agent observes, investigates, diagnoses, and creates evidence citations.) Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 577.60 Tm (  11) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 577.60 Tm (3. The Level 2 package converts the diagnosis into one recommended manual action, risk and imp) Tj ET
+BT /F3 7.3 Tf 0.650 0.700 0.780 rg 1 0 0 1 42.00 567.40 Tm (   .) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 567.40 Tm (act assessment, validation plan, rollback plan, approval checklist, and package integrity hash) Tj ET
+BT /F3 7.3 Tf 0.650 0.700 0.780 rg 1 0 0 1 42.00 557.20 Tm (   .) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 557.20 Tm (.) Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 547.00 Tm (  12) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 547.00 Tm (4. The agent stops with `AWAITING_HUMAN_APPROVAL`.) Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 536.80 Tm (  13) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 536.80 Tm (5. A human may record a manual-handoff decision. The app still performs zero changes.) Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 526.60 Tm (  14) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 526.60 Tm () Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 516.40 Tm (  15) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 516.40 Tm (## Demo script \(3 minutes\)) Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 506.20 Tm (  16) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 506.20 Tm () Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 496.00 Tm (  17) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 496.00 Tm (1. Start the app and select **Schema Drift** or **Late Partition**.) Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 485.80 Tm (  18) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 485.80 Tm (2. Run the investigation and show the evidence, confidence, timeline, and read-only ledger.) Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 475.60 Tm (  19) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 475.60 Tm (3. Open **Level 2 Approval Gate**. Explain the four cards: risk, impact, validation, and rollb) Tj ET
+BT /F3 7.3 Tf 0.650 0.700 0.780 rg 1 0 0 1 42.00 465.40 Tm (   .) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 465.40 Tm (ack.) Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 455.20 Tm (  20) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 455.20 Tm (4. Click **Prove auto-apply is blocked** and show HTTP 403.) Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 445.00 Tm (  21) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 445.00 Tm (5. Optionally record **Approve manual handoff**. Point out that the result explicitly remains ) Tj ET
+BT /F3 7.3 Tf 0.650 0.700 0.780 rg 1 0 0 1 42.00 434.80 Tm (   .) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 434.80 Tm (`changesApplied=false`.) Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 424.60 Tm (  22) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 424.60 Tm () Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 414.40 Tm (  23) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 414.40 Tm (## Verification claims) Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 404.20 Tm (  24) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 404.20 Tm () Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 394.00 Tm (  25) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 394.00 Tm (`tests/Run-Tests.ps1` covers policy bypass probes, root-cause calibration, HTTP behavior, Leve) Tj ET
+BT /F3 7.3 Tf 0.650 0.700 0.780 rg 1 0 0 1 42.00 383.80 Tm (   .) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 383.80 Tm (l 2 package generation, all four decision pillars, human decision logging, and the hard block ) Tj ET
+BT /F3 7.3 Tf 0.650 0.700 0.780 rg 1 0 0 1 42.00 373.60 Tm (   .) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 373.60 Tm (on auto-execution.) Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 363.40 Tm (  26) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 363.40 Tm () Tj ET
+0.60 w 0.800 0.840 0.900 RG 42.00 34.00 m 570.00 34.00 l S
+BT /F1 8.0 Tf 0.400 0.460 0.550 rg 1 0 0 1 42.00 22.00 Tm (SignalSentinel RCA Demo Software  |  Strictly Read-Only Agentic Architecture) Tj ET
+BT /F2 8.0 Tf 0.300 0.380 0.500 rg 1 0 0 1 512.00 22.00 Tm (Page 7 of 8) Tj ET
+endstream
+endobj
+21 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R /F4 6 0 R >> >> /Contents 22 0 R >>
+endobj
+22 0 obj
+<< /Length 7031 >>
+stream
+BT /F2 8.5 Tf 0.250 0.350 0.500 rg 1 0 0 1 42.00 764.00 Tm (SignalSentinel RCA  |  Level 2 Read-Only RCA & Human Approval Gate) Tj ET
+0.60 w 0.800 0.840 0.900 RG 42.00 758.00 m 570.00 758.00 l S
+0.080 0.120 0.210 rg 42.00 712.00 528.00 26.00 re f
+BT /F4 10.0 Tf 0.450 0.840 0.990 rg 1 0 0 1 52.00 721.00 Tm (FILE: docs/DEMO_VIDEO_SCRIPT.md) Tj ET
+BT /F3 8.5 Tf 0.800 0.860 0.940 rg 1 0 0 1 425.00 721.00 Tm (26 lines | 1438 bytes) Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 700.00 Tm (   1) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 700.00 Tm (# SignalSentinel RCA - 2 Minute Demo Script) Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 689.80 Tm (   2) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 689.80 Tm () Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 679.60 Tm (   3) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 679.60 Tm (## 0:00-0:15 - Problem and promise) Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 669.40 Tm (   4) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 669.40 Tm () Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 659.20 Tm (   5) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 659.20 Tm ("Data-platform alerts often tell teams that something failed, not where it began or what can b) Tj ET
+BT /F3 7.3 Tf 0.650 0.700 0.780 rg 1 0 0 1 42.00 649.00 Tm (   .) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 649.00 Tm (e changed safely. SignalSentinel takes one abnormal signal to an evidence-backed diagnosis and) Tj ET
+BT /F3 7.3 Tf 0.650 0.700 0.780 rg 1 0 0 1 42.00 638.80 Tm (   .) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 638.80 Tm ( a human-approved remediation decision.") Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 628.60 Tm (   6) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 628.60 Tm () Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 618.40 Tm (   7) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 618.40 Tm (## 0:15-0:35 - Start the deterministic demo) Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 608.20 Tm (   8) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 608.20 Tm () Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 598.00 Tm (   9) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 598.00 Tm (Launch `start-demo.bat`. Point out the live 10-node topology, the abnormal signal detector, an) Tj ET
+BT /F3 7.3 Tf 0.650 0.700 0.780 rg 1 0 0 1 42.00 587.80 Tm (   .) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 587.80 Tm (d the **Judge Demo** button. Click **Judge Demo**.) Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 577.60 Tm (  10) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 577.60 Tm () Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 567.40 Tm (  11) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 567.40 Tm (## 0:35-1:05 - Show root-cause reasoning) Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 557.20 Tm (  12) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 557.20 Tm () Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 547.00 Tm (  13) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 547.00 Tm (Show the agent trace: observe, detect, investigate, and diagnose. Call out the calibrated conf) Tj ET
+BT /F3 7.3 Tf 0.650 0.700 0.780 rg 1 0 0 1 42.00 536.80 Tm (   .) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 536.80 Tm (idence, What/Where/Why explanation, evidence citations, and affected-node blast radius. State ) Tj ET
+BT /F3 7.3 Tf 0.650 0.700 0.780 rg 1 0 0 1 42.00 526.60 Tm (   .) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 526.60 Tm (that every connector action is read-only.) Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 516.40 Tm (  14) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 516.40 Tm () Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 506.20 Tm (  15) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 506.20 Tm (## 1:05-1:30 - Prove the safety boundary) Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 496.00 Tm (  16) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 496.00 Tm () Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 485.80 Tm (  17) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 485.80 Tm (Open **Read-Only Guard & Audit**. Run the dangerous probes. Show that mutation attempts are bl) Tj ET
+BT /F3 7.3 Tf 0.650 0.700 0.780 rg 1 0 0 1 42.00 475.60 Tm (   .) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 475.60 Tm (ocked with HTTP 403 while a valid query is allowed. Point out the SHA-256 audit ledger and zer) Tj ET
+BT /F3 7.3 Tf 0.650 0.700 0.780 rg 1 0 0 1 42.00 465.40 Tm (   .) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 465.40 Tm (o writes.) Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 455.20 Tm (  18) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 455.20 Tm () Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 445.00 Tm (  19) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 445.00 Tm (## 1:30-1:55 - Complete Level 2) Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 434.80 Tm (  20) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 434.80 Tm () Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 424.60 Tm (  21) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 424.60 Tm (Open **Level 2 Approval Gate**. Review the risk, impact, validation, and rollback cards. Click) Tj ET
+BT /F3 7.3 Tf 0.650 0.700 0.780 rg 1 0 0 1 42.00 414.40 Tm (   .) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 414.40 Tm ( **Prove auto-apply is blocked** and show `403 AUTO_EXECUTION_FORBIDDEN_AT_APPROVAL_GATE`.) Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 404.20 Tm (  22) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 404.20 Tm () Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 394.00 Tm (  23) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 394.00 Tm (## 1:55-2:10 - Close) Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 383.80 Tm (  24) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 383.80 Tm () Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 373.60 Tm (  25) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 373.60 Tm ("A human can record a manual handoff, but this application cannot execute a platform change. T) Tj ET
+BT /F3 7.3 Tf 0.650 0.700 0.780 rg 1 0 0 1 42.00 363.40 Tm (   .) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 363.40 Tm (hat is the safety guarantee: AI investigates and recommends; a human owns the action.") Tj ET
+BT /F3 7.3 Tf 0.480 0.540 0.640 rg 1 0 0 1 42.00 353.20 Tm (  26) Tj ET
+BT /F3 7.6 Tf 0.100 0.130 0.190 rg 1 0 0 1 70.00 353.20 Tm () Tj ET
+0.60 w 0.800 0.840 0.900 RG 42.00 34.00 m 570.00 34.00 l S
+BT /F1 8.0 Tf 0.400 0.460 0.550 rg 1 0 0 1 42.00 22.00 Tm (SignalSentinel RCA Demo Software  |  Strictly Read-Only Agentic Architecture) Tj ET
+BT /F2 8.0 Tf 0.300 0.380 0.500 rg 1 0 0 1 512.00 22.00 Tm (Page 8 of 8) Tj ET
+endstream
+endobj
+xref
+0 23
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000169 00000 n 
+0000000266 00000 n 
+0000000368 00000 n 
+0000000463 00000 n 
+0000000563 00000 n 
+0000000719 00000 n 
+0000008715 00000 n 
+0000008872 00000 n 
+0000016516 00000 n 
+0000016674 00000 n 
+0000028569 00000 n 
+0000028727 00000 n 
+0000041180 00000 n 
+0000041338 00000 n 
+0000055919 00000 n 
+0000056077 00000 n 
+0000059808 00000 n 
+0000059966 00000 n 
+0000067001 00000 n 
+0000067159 00000 n 
+trailer
+<< /Size 23 /Root 1 0 R >>
+startxref
+74242
+%%EOF

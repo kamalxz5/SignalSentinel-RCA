@@ -935,6 +935,11 @@
 
     el("btnInvestigate").addEventListener("click", runInvestigation);
 
+    el("btnJudgeDemo").addEventListener("click", function () {
+      showToast("Judge demo started: schema drift → RCA → approval package", "ok");
+      activateScenarioById("scn_schema_drift", true);
+    });
+
     el("btnOpenGuard").addEventListener("click", function () {
       switchTab("guard");
       apiGet("/api/audit").then(renderAuditLedger);

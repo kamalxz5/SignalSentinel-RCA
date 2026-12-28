@@ -29,7 +29,7 @@ $Manifest = @(
     @{ Path = "web\index.html"; Role = "Observability & RCA console markup" },
     @{ Path = "web\styles.css"; Role = "Dark-mode dashboard stylesheet" },
     @{ Path = "web\app.js"; Role = "SVG topology, trace playback & guard UI logic" },
-    @{ Path = "tests\Run-Tests.ps1"; Role = "152-assertion security, RCA, export & HTTP suite" },
+    @{ Path = "tests\Run-Tests.ps1"; Role = "163-assertion security, RCA, export & HTTP suite" },
     @{ Path = "tests\Run-UiE2ETests.ps1"; Role = "12-assertion headless Edge/Chrome CDP UI E2E suite" },
     @{ Path = "package.json"; Role = "Playwright test manifest for Node/CI environments" },
     @{ Path = "playwright.config.mjs"; Role = "Playwright browser test & server configuration" },
