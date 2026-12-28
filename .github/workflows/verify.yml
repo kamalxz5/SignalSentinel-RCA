@@ -12,8 +12,9 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Run backend, security and Level 2 gate checks
-        shell: pwsh
+        # Match the Windows PowerShell 5.1 + .NET Framework runtime used by the zero-dependency demo.
+        shell: powershell
         run: ./tests/Run-Tests.ps1
       - name: Run real-browser UI checks
-        shell: pwsh
+        shell: powershell
         run: ./tests/Run-UiE2ETests.ps1
