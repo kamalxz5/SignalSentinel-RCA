@@ -329,6 +329,47 @@ namespace SignalSentinel
         }
     }
 
+    // Level 2: an advisory-only change proposal. Nothing in this model is executable.
+    public class ApprovalPackage
+    {
+        public string packageId { get; set; }
+        public string reportId { get; set; }
+        public string status { get; set; }
+        public bool agentStoppedAtGate { get; set; }
+        public bool changesApplied { get; set; }
+        public string integrityHash { get; set; }
+        public string generatedAt { get; set; }
+        public string recommendedAction { get; set; }
+        public string ownerTeam { get; set; }
+        public Dictionary<string, object> riskAssessment { get; set; }
+        public Dictionary<string, object> impactAssessment { get; set; }
+        public Dictionary<string, object> validationPlan { get; set; }
+        public Dictionary<string, object> rollbackPlan { get; set; }
+        public List<string> approvalChecklist { get; set; }
+        public List<string> readOnlyEvidenceRefs { get; set; }
+        public List<ApprovalDecision> decisionLog { get; set; }
+
+        public ApprovalPackage()
+        {
+            riskAssessment = new Dictionary<string, object>();
+            impactAssessment = new Dictionary<string, object>();
+            validationPlan = new Dictionary<string, object>();
+            rollbackPlan = new Dictionary<string, object>();
+            approvalChecklist = new List<string>();
+            readOnlyEvidenceRefs = new List<string>();
+            decisionLog = new List<ApprovalDecision>();
+        }
+    }
+
+    public class ApprovalDecision
+    {
+        public string decision { get; set; }
+        public string decidedBy { get; set; }
+        public string note { get; set; }
+        public string timestamp { get; set; }
+        public string decisionHash { get; set; }
+    }
+
     public class ScenarioDefinition
     {
         public string id { get; set; }

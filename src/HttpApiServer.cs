@@ -22,6 +22,7 @@ namespace SignalSentinel
         private readonly ReadOnlyPolicyGuard _guard;
         private readonly ReadOnlyToolGateway _gateway;
         private readonly AgenticRcaEngine _agent;
+        private readonly RemediationAndApprovalEngine _approvalEngine;
         private readonly JavaScriptSerializer _json;
         private readonly object _cacheLock = new object();
         private readonly Dictionary<string, StaticCacheItem> _staticCache = new Dictionary<string, StaticCacheItem>(StringComparer.OrdinalIgnoreCase);
@@ -32,6 +33,7 @@ namespace SignalSentinel
         private volatile bool _running = false;
         private int _boundPort = 0;
         private DiagnosisReport _latestReport = null;
+        private ApprovalPackage _latestApprovalPackage = null;
 
         public HttpApiServer(string webRoot, LivePlatformTwin twin, ReadOnlyPolicyGuard guard, ReadOnlyToolGateway gateway, AgenticRcaEngine agent)
         {
@@ -40,6 +42,7 @@ namespace SignalSentinel
             _guard = guard;
             _gateway = gateway;
             _agent = agent;
+            _approvalEngine = new RemediationAndApprovalEngine();
             _json = new JavaScriptSerializer();
             _json.MaxJsonLength = 16 * 1024 * 1024;
         }
@@ -164,6 +167,7 @@ namespace SignalSentinel
                 Dictionary<string, object> snap = _twin.GetPlatformStateSnapshot();
                 snap["readOnlyAudit"] = _guard.VerifyAuditIntegrity();
                 snap["latestReport"] = _latestReport;
+                snap["approvalPackage"] = _latestApprovalPackage;
                 WriteJson(stream, 200, "OK", snap, allowGzip, reqSw);
                 return;
             }
@@ -180,6 +184,7 @@ namespace SignalSentinel
                 string scenarioId = body.ContainsKey("scenarioId") ? (string)body["scenarioId"] : "scn_schema_drift";
                 _twin.ActivateScenario(scenarioId);
                 _latestReport = null;
+                _latestApprovalPackage = null;
                 WriteJson(stream, 200, "OK", _twin.GetPlatformStateSnapshot(), allowGzip, reqSw);
                 return;
             }
@@ -225,6 +230,7 @@ namespace SignalSentinel
                     created = _twin.InjectCustomFault(faultType, targetNode, severity, note);
                 }
                 _latestReport = null;
+                _latestApprovalPackage = null;
                 Dictionary<string, object> res = _twin.GetPlatformStateSnapshot();
                 res["injectedSignal"] = created;
                 WriteJson(stream, 200, "OK", res, allowGzip, reqSw);
@@ -248,7 +254,59 @@ namespace SignalSentinel
 
                 DiagnosisReport report = _agent.InvestigateSignal(sig, provider, apiKey, modelName);
                 _latestReport = report;
+                _latestApprovalPackage = _approvalEngine.Build(report);
+                report.readOnlyCompliance["agentStoppedAtApprovalGate"] = true;
+                report.readOnlyCompliance["changesApplied"] = false;
+                report.readOnlyCompliance["approvalPackageId"] = _latestApprovalPackage.packageId;
                 WriteJson(stream, 200, "OK", report, allowGzip, reqSw);
+                return;
+            }
+
+            if (path == "/api/approval-package" && method == "GET")
+            {
+                if (_latestApprovalPackage == null) { WriteJson(stream, 404, "Not Found", new Dictionary<string, object> { { "error", "Run an investigation to generate an approval package." } }, allowGzip, reqSw); return; }
+                WriteJson(stream, 200, "OK", _latestApprovalPackage, allowGzip, reqSw);
+                return;
+            }
+
+            if (path == "/api/approval-package/export" && method == "GET")
+            {
+                if (_latestApprovalPackage == null) { WriteJson(stream, 404, "Not Found", new Dictionary<string, object> { { "error", "Run an investigation to generate an approval package." } }, allowGzip, reqSw); return; }
+                Dictionary<string, string> qs = ParseQueryString(req.QueryString);
+                string fmt = qs.ContainsKey("format") ? qs["format"].ToLowerInvariant() : "markdown";
+                if (fmt == "json")
+                {
+                    WriteBytes(stream, 200, "OK", "application/json; charset=utf-8", Encoding.UTF8.GetBytes(_json.Serialize(_latestApprovalPackage)), allowGzip, reqSw, "attachment; filename=\"" + _latestApprovalPackage.packageId + ".json\"");
+                }
+                else
+                {
+                    WriteBytes(stream, 200, "OK", "text/markdown; charset=utf-8", Encoding.UTF8.GetBytes(BuildApprovalPackageMarkdown(_latestApprovalPackage)), allowGzip, reqSw, "attachment; filename=\"" + _latestApprovalPackage.packageId + ".md\"");
+                }
+                return;
+            }
+
+            if (path == "/api/approval/decide" && method == "POST")
+            {
+                if (_latestApprovalPackage == null) { WriteJson(stream, 404, "Not Found", new Dictionary<string, object> { { "error", "No approval package available." } }, allowGzip, reqSw); return; }
+                Dictionary<string, object> body = ParseBodyJson(req.Body);
+                string decision = body.ContainsKey("decision") ? (string)body["decision"] : "";
+                string decidedBy = body.ContainsKey("decidedBy") ? (string)body["decidedBy"] : "human-operator";
+                string note = body.ContainsKey("note") ? (string)body["note"] : "";
+                try { _approvalEngine.RecordDecision(_latestApprovalPackage, decision, decidedBy, note); }
+                catch (Exception ex) { WriteJson(stream, 400, "Bad Request", new Dictionary<string, object> { { "error", ex.Message } }, allowGzip, reqSw); return; }
+                WriteJson(stream, 200, "OK", _latestApprovalPackage, allowGzip, reqSw);
+                return;
+            }
+
+            // This demo intentionally never crosses the approval gate. These routes are a proof, not a back door.
+            if ((path == "/api/remediation/execute" || path == "/api/approval/apply") && method == "POST")
+            {
+                Dictionary<string, object> denied = new Dictionary<string, object>();
+                denied["error"] = "AUTO_EXECUTION_FORBIDDEN_AT_APPROVAL_GATE";
+                denied["agentStoppedAtGate"] = true;
+                denied["changesApplied"] = false;
+                denied["instruction"] = "Use a human-approved manual operations process; this application cannot execute changes.";
+                WriteJson(stream, 403, "Forbidden", denied, allowGzip, reqSw);
                 return;
             }
 
@@ -514,6 +572,24 @@ namespace SignalSentinel
                     r.readOnlyCompliance.ContainsKey("writesExecuted") ? r.readOnlyCompliance["writesExecuted"] : 0,
                     r.readOnlyCompliance.ContainsKey("chainValid") ? r.readOnlyCompliance["chainValid"] : true);
             }
+            return sb.ToString();
+        }
+
+        private static string BuildApprovalPackageMarkdown(ApprovalPackage p)
+        {
+            StringBuilder sb = new StringBuilder();
+            sb.AppendFormat("# Level 2 Approval Package: {0}\n\n", p.packageId);
+            sb.AppendFormat("- **RCA report:** `{0}`\n- **Status:** **{1}**\n- **Agent stopped at gate:** `{2}`\n- **Changes applied:** `{3}`\n- **Integrity hash:** `{4}`\n\n", p.reportId, p.status, p.agentStoppedAtGate, p.changesApplied, p.integrityHash);
+            sb.AppendFormat("## Recommended Manual Action\n{0}\n\nOwner: **{1}**\n\n", p.recommendedAction, p.ownerTeam);
+            sb.AppendLine("## Risk Assessment");
+            foreach (KeyValuePair<string, object> item in p.riskAssessment) sb.AppendFormat("- **{0}:** {1}\n", item.Key, item.Value);
+            sb.AppendLine("\n## Impact Assessment");
+            foreach (KeyValuePair<string, object> item in p.impactAssessment) sb.AppendFormat("- **{0}:** {1}\n", item.Key, item.Value);
+            sb.AppendLine("\n## Validation Plan");
+            foreach (KeyValuePair<string, object> item in p.validationPlan) sb.AppendFormat("- **{0}:** {1}\n", item.Key, item.Value);
+            sb.AppendLine("\n## Rollback Plan");
+            foreach (KeyValuePair<string, object> item in p.rollbackPlan) sb.AppendFormat("- **{0}:** {1}\n", item.Key, item.Value);
+            sb.AppendLine("\n> This document is advisory only. Manual operations owns any approved execution; this application cannot apply changes.");
             return sb.ToString();
         }
 

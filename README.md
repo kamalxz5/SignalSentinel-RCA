@@ -1,6 +1,6 @@
-# SignalSentinel RCA — Read-Only AI Agentic Root-Cause Analysis Demo Model
+# SignalSentinel RCA — Level 2 Read-Only AI Agentic RCA & Approval Gate
 
-**SignalSentinel RCA** is a zero-dependency, locally runnable demo software model demonstrating an **AI agentic workflow** that takes an abnormal telemetry signal from a live data platform, autonomously **observes & detects**, **investigates** across upstream and downstream subsystems, and **diagnoses the root cause** with a **calibrated confidence score** and **verifiable supporting evidence** — while remaining **strictly read-only** against every system it touches.
+**SignalSentinel RCA** is a zero-dependency, locally runnable Level 2 demo. It takes abnormal live-platform telemetry through **observe → detect → investigate → diagnose → recommend → human approval gate**. The application is strictly read-only: it prepares a manual remediation decision package but never applies changes.
 
 ## Architecture & Software Model
 
@@ -15,6 +15,19 @@ TcpListener API Server (src/HttpApiServer.cs)
                                 ▼
                          ReadOnlyPolicyGuard (allowlist + SQL/cmd lexer + SHA-256 audit chain)
 ```
+
+### Level 2: Recommendation & Human Approval Gate
+
+After every diagnosis, `RemediationAndApprovalEngine` creates a SHA-256 integrity-bound approval package with all Level 2 decision pillars:
+
+- risk tier/score, inaction risk, and mitigations;
+- operational/business impact and affected-node blast radius;
+- staging/canary validation plan with objective exit criteria;
+- rollback trigger and ordered rollback steps.
+
+The package status is `AWAITING_HUMAN_APPROVAL`; `agentStoppedAtGate=true` and `changesApplied=false`. The only decision action is an auditable **manual handoff** record. Attempts to call `/api/remediation/execute` or `/api/approval/apply` always return `403 AUTO_EXECUTION_FORBIDDEN_AT_APPROVAL_GATE`.
+
+Packages can be downloaded for a review panel from `/api/approval-package/export?format=markdown` or `?format=json` after an investigation.
 
 ### 1. Three-Layer Read-Only Enforcement
 1. **Capability Isolation**: `AgenticRcaEngine` receives ONLY `ReadOnlyToolGateway` and `ReadOnlyPolicyGuard`. It has zero reference to `LivePlatformTwin` or any mutation API.

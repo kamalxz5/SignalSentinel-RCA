@@ -240,6 +240,14 @@ try {
         $diagSnap = $Cdp.EvalString('({ text: document.getElementById("diagnosisContainer").innerText, status: document.getElementById("invStatusText").textContent })') | ConvertFrom-Json
         Assert-UiTrue ($diagSnap.text.Contains("DataSkewOOM") -and $diagSnap.text.Contains("clickstream_edge")) "Browser UI shows DataSkewOOM root cause at clickstream_edge"
 
+        # Level 2 package is visible and exposes a live proof that automation cannot apply the recommendation.
+        $null = $Cdp.EvalString('(function(){ document.querySelector("[data-tab=''approval'']").click(); return true; })()')
+        $approvalLoaded = Wait-ForJsCondition $Cdp 'document.getElementById("approvalContainer").innerText.indexOf("AWAITING_HUMAN_APPROVAL") >= 0 && document.getElementById("approvalContainer").innerText.indexOf("0 CHANGES APPLIED") >= 0' 8000
+        Assert-UiTrue $approvalLoaded "Level 2 Approval Gate displays mandatory stop and zero-change proof"
+        $null = $Cdp.EvalString('(function(){ document.getElementById("btnProveAutoBlocked").click(); return true; })()')
+        $autoBlocked = Wait-ForJsCondition $Cdp 'document.getElementById("approvalResult").textContent.indexOf("AUTO_EXECUTION_FORBIDDEN_AT_APPROVAL_GATE") >= 0' 8000
+        Assert-UiTrue $autoBlocked "Level 2 UI proves auto-apply is blocked with explicit 403 code"
+
         # 2. Switch to Security Guard tab & click "Run All 5 Probes"
         $null = $Cdp.EvalString('(function(){ document.querySelector("[data-tab=''guard'']").click(); return true; })()')
         $null = $Cdp.EvalString('(function(){ document.getElementById("btnRunAllProbes").click(); return true; })()')

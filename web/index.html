@@ -203,6 +203,7 @@
           <button class="tab-btn active" data-tab="diagnosis" type="button">1. Root-Cause Diagnosis</button>
           <button class="tab-btn" data-tab="guard" type="button">2. Read-Only Guard &amp; Audit</button>
           <button class="tab-btn" data-tab="faultlab" type="button">3. Custom Fault &amp; Signal Lab</button>
+          <button class="tab-btn" data-tab="approval" type="button">4. Level 2 Approval Gate</button>
         </div>
 
         <!-- TAB 1: DIAGNOSIS REPORT -->
@@ -383,6 +384,15 @@
               </div>
               <button id="btnSubmitSignal" class="btn-secondary" type="button">Submit Custom Signal &amp; Investigate</button>
             </div>
+          </div>
+        </div>
+
+        <!-- TAB 4: LEVEL 2 APPROVAL PACKAGE -->
+        <div id="tab-approval" class="tab-pane">
+          <div id="approvalContainer" class="diagnosis-empty">
+            <div class="empty-illustration">🛑</div>
+            <h3>Human Approval Gate</h3>
+            <p>After diagnosis, the agent produces an advisory remediation package and stops. No system change can be executed from this console.</p>
           </div>
         </div>
       </article>

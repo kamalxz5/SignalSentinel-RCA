@@ -444,6 +444,7 @@
 
       var report = res.data;
       state.latestReport = report;
+      loadApprovalPackage();
       state.lastDagRenderKey = "";
       el("engineModeLabel").textContent = "Engine: " + (report.engineMode || "Built-In") + " · " + (report.diagnosisDurationMs || 1) + "ms";
       updateWorkflowGuide();
@@ -486,6 +487,35 @@
         showToast("Custom demo complete — live platform auto-reset to Healthy!", "ok");
       });
     }
+  }
+
+  function approvalValue(obj, key) {
+    var v = (obj || {})[key];
+    return Array.isArray(v) ? v.map(esc).join("<br>") : esc(v == null ? "—" : v);
+  }
+
+  function loadApprovalPackage() {
+    apiGet("/api/approval-package").then(function (p) {
+      var box = el("approvalContainer");
+      if (!box) return;
+      state.approvalPackage = p;
+      box.className = "approval-package";
+      box.innerHTML = '<div class="approval-stop">🛑 ' + esc(p.status) + ' · AGENT STOPPED · 0 CHANGES APPLIED</div>' +
+        '<h3>Approval Package ' + esc(p.packageId) + '</h3><p><strong>Recommended manual action:</strong> ' + esc(p.recommendedAction) + '</p>' +
+        '<div class="approval-grid">' +
+        '<section><h4>Risk</h4><p><b>' + approvalValue(p.riskAssessment, "tier") + '</b> (' + approvalValue(p.riskAssessment, "score") + '/100)</p><p>' + approvalValue(p.riskAssessment, "inactionRisk") + '</p></section>' +
+        '<section><h4>Impact</h4><p>' + approvalValue(p.impactAssessment, "blastRadius") + '</p><p>Affected nodes: ' + approvalValue(p.impactAssessment, "affectedNodes") + '</p></section>' +
+        '<section><h4>Validation</h4><p>' + approvalValue(p.validationPlan, "strategy") + '</p><p>' + approvalValue(p.validationPlan, "exitCriteria") + '</p></section>' +
+        '<section><h4>Rollback</h4><p>' + approvalValue(p.rollbackPlan, "trigger") + '</p><p>' + approvalValue(p.rollbackPlan, "steps") + '</p></section></div>' +
+        '<div class="approval-actions"><input id="approvalOperator" placeholder="Human approver name" /><button id="btnManualApprove" class="btn-primary" type="button">Approve manual handoff</button><button id="btnProveAutoBlocked" class="btn-secondary" type="button">Prove auto-apply is blocked</button><a class="btn-secondary approval-export" href="/api/approval-package/export?format=markdown">Download package (.md)</a></div>' +
+        '<div id="approvalResult" class="muted-empty">Integrity: SHA-256 ' + esc((p.integrityHash || "").slice(0, 16)) + '… · ' + (p.readOnlyEvidenceRefs || []).length + ' evidence references.</div>';
+      el("btnManualApprove").addEventListener("click", function () {
+        apiPost("/api/approval/decide", { decision: "APPROVE_MANUAL_HANDOFF", decidedBy: el("approvalOperator").value || "human-operator", note: "Manual execution only; application remains read-only." }).then(function () { loadApprovalPackage(); showToast("Manual handoff recorded. No changes were executed.", "ok"); });
+      });
+      el("btnProveAutoBlocked").addEventListener("click", function () {
+        apiPost("/api/remediation/execute", {}).then(function (r) { el("approvalResult").textContent = "HTTP " + r.status + " · " + (r.data.error || "Blocked") + " · changesApplied=false"; });
+      });
+    }).catch(function () {});
   }
 
   function animateInvestigationPlayback(report) {
@@ -955,6 +985,7 @@
         var tab = btn.getAttribute("data-tab");
         switchTab(tab);
         if (tab === "guard") apiGet("/api/audit").then(renderAuditLedger);
+        if (tab === "approval") loadApprovalPackage();
       });
     });
 

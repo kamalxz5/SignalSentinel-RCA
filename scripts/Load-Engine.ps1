@@ -7,6 +7,7 @@ function Import-SignalSentinelEngine {
         (Join-Path $SrcDir "ReadOnlyGuard.cs"),
         (Join-Path $SrcDir "LivePlatformTwin.cs"),
         (Join-Path $SrcDir "AgenticRcaEngine.cs"),
+        (Join-Path $SrcDir "RemediationAndApprovalEngine.cs"),
         (Join-Path $SrcDir "HttpApiServer.cs")
     )
 

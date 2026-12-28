@@ -239,6 +239,26 @@ try {
     Assert-Equal $invResp.rootCauseNodeId "erp_sftp_sync" "POST /api/investigate identifies erp_sftp_sync"
     Assert-True (-not [string]::IsNullOrWhiteSpace($invResp.executiveSummary)) "POST /api/investigate returns executiveSummary"
 
+    # Level 2: package contains all required decision pillars and the server cannot execute it.
+    $pkgRaw = Invoke-LoopbackHttp "$BaseUrl/api/approval-package"
+    Assert-Equal $pkgRaw.Status 200 "GET /api/approval-package returns Level 2 package"
+    $pkg = $pkgRaw.Body | ConvertFrom-Json
+    Assert-Equal $pkg.status "AWAITING_HUMAN_APPROVAL" "Level 2 package stops at human approval gate"
+    Assert-True ($pkg.agentStoppedAtGate -and -not $pkg.changesApplied) "Level 2 package proves agent stopped and applied zero changes"
+    Assert-True ($null -ne $pkg.riskAssessment -and $null -ne $pkg.impactAssessment -and $null -ne $pkg.validationPlan -and $null -ne $pkg.rollbackPlan) "Level 2 package contains risk, impact, validation, and rollback"
+    $autoApply = Invoke-LoopbackHttp "$BaseUrl/api/remediation/execute" "POST" '{}'
+    Assert-Equal $autoApply.Status 403 "POST /api/remediation/execute is hard-blocked at approval gate"
+    Assert-True ($autoApply.Body.Contains("AUTO_EXECUTION_FORBIDDEN_AT_APPROVAL_GATE")) "Auto-execution block returns explicit proof code"
+    $humanDecision = Invoke-LoopbackHttp "$BaseUrl/api/approval/decide" "POST" '{"decision":"APPROVE_MANUAL_HANDOFF","decidedBy":"test-operator","note":"verified"}'
+    Assert-Equal $humanDecision.Status 200 "POST /api/approval/decide records human manual handoff"
+    $humanPkg = $humanDecision.Body | ConvertFrom-Json
+    Assert-True ($humanPkg.decisionLog.Count -eq 1 -and -not $humanPkg.changesApplied) "Human decision is logged without platform mutation"
+    $pkgExportMd = Invoke-LoopbackHttp "$BaseUrl/api/approval-package/export?format=markdown"
+    Assert-Equal $pkgExportMd.Status 200 "Level 2 approval package Markdown export returns 200"
+    Assert-True ($pkgExportMd.Body.Contains("Level 2 Approval Package") -and $pkgExportMd.Body.Contains("Changes applied")) "Approval package Markdown export contains stop-gate proof"
+    $pkgExportJson = Invoke-LoopbackHttp "$BaseUrl/api/approval-package/export?format=json"
+    Assert-Equal $pkgExportJson.Status 200 "Level 2 approval package JSON export returns 200"
+
     $exportMd = Invoke-LoopbackHttp "$BaseUrl/api/report/export?format=markdown"
     Assert-Equal $exportMd.Status 200 "GET /api/report/export?format=markdown returns 200 after investigation"
     Assert-True ($exportMd.Body.Contains("# Incident Root-Cause Report:") -and $exportMd.Body.Contains("## Blast Radius")) "Markdown export contains structured RCA postmortem sections"

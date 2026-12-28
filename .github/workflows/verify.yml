@@ -1,0 +1,19 @@
+name: Verify SignalSentinel
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  windows-verification:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Run backend, security and Level 2 gate checks
+        shell: pwsh
+        run: ./tests/Run-Tests.ps1
+      - name: Run real-browser UI checks
+        shell: pwsh
+        run: ./tests/Run-UiE2ETests.ps1
